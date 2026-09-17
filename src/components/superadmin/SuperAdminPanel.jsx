@@ -6,10 +6,11 @@ import {
   getAllCompanies, createCompany, deleteCompany,
   updateSettings, getCategoriesForCompany,
   adminCreateCategory, adminDeleteCategory,
-  getAllUsers, updateUserRole, assignUserToCompany, assignUserBranch,
+  getAllUsers, updateUserRole, assignUserToCompany, assignUserBranch, adminDeleteProfile,
 } from "../../services/superadmin.service.js";
 import { setManagerBranches } from "../../services/enterprise.service.js";
 import { toast } from "../shared/Toast.jsx";
+import { SingleUseInvites } from "./SingleUseInvites.jsx";
 
 const S = {
   wrap:   { minHeight:"100vh", background:"#0a0a0f", color:"#f0ede8", fontFamily:"'DM Sans',sans-serif", padding:"20px 18px", paddingBottom:80 },
@@ -210,6 +211,7 @@ function UsersTab() {
   const [deleting, setDeleting] = useState(null);
   const [confirm, setConfirm] = useState(null);
   const [managerBranchMap, setManagerBranchMap] = useState({}); // manager_id -> [branch_id]
+  const [adminError, setAdminError] = useState("");
   useEffect(() => {
     getAllUsers().then(setUsers);
     getAllCompanies().then(setCompanies);
@@ -221,17 +223,25 @@ function UsersTab() {
     });
   }, []);
 
-  const changeRole = async (id, role) => { await updateUserRole(id, role); setUsers(p => p.map(u => u.id===id?{...u,role}:u)); };
-  const assign = async (id, company_id) => { await assignUserToCompany(id, company_id||null, null); setUsers(p => p.map(u => u.id===id?{...u,company_id:company_id||null,branch_id:null,branch:null}:u)); };
+  const changeRole = async (id, role) => {
+    try { const updated = await updateUserRole(id, role); setUsers(p => p.map(u => u.id===id ? { ...u, ...updated } : u)); setAdminError(""); }
+    catch (e) { setAdminError(e.message); }
+  };
+  const assign = async (id, company_id) => {
+    try { const updated = await assignUserToCompany(id, company_id||null, null); setUsers(p => p.map(u => u.id===id ? { ...u, ...updated, branch:null } : u)); setAdminError(""); }
+    catch (e) { setAdminError(e.message); }
+  };
   const changeBranch = async (id, branch_id) => {
-    const updated = await assignUserBranch(id, branch_id);
-    setUsers(p => p.map(u => u.id===id ? { ...u, branch_id: updated.branch_id, branch: branches.find(b=>b.id===updated.branch_id) ?? null } : u));
+    try {
+      const updated = await assignUserBranch(id, branch_id);
+      setUsers(p => p.map(u => u.id===id ? { ...u, ...updated, branch: branches.find(b=>b.id===updated.branch_id) ?? null } : u)); setAdminError("");
+    } catch (e) { setAdminError(e.message); }
   };
   const toggleManagerBranch = async (managerId, branchId) => {
     const current = managerBranchMap[managerId] ?? [];
     const next = current.includes(branchId) ? current.filter(b => b !== branchId) : [...current, branchId];
-    setManagerBranchMap(p => ({ ...p, [managerId]: next }));
-    await setManagerBranches(managerId, next);
+    try { await setManagerBranches(managerId, next); setManagerBranchMap(p => ({ ...p, [managerId]: next })); setAdminError(""); }
+    catch (e) { setAdminError(e.message); }
   };
   const changeEmployeeId = async (id, employee_id) => {
     await supabase.from("profiles").update({ employee_id: employee_id || null }).eq("id", id);
@@ -240,7 +250,8 @@ function UsersTab() {
   const deleteUser = (id) => {
     setConfirm({ message:"Delete this user permanently?", onConfirm: async () => {
       setDeleting(id); setConfirm(null);
-      try { await supabase.from("profiles").delete().eq("id", id); setUsers(p => p.filter(u => u.id !== id)); }
+      try { await adminDeleteProfile(id); setUsers(p => p.filter(u => u.id !== id)); setAdminError(""); }
+      catch (e) { setAdminError(e.message); }
       finally { setDeleting(null); }
     }});
   };
@@ -252,6 +263,7 @@ function UsersTab() {
 
   return (
     <div>
+      {adminError && <div role="alert" style={{ color:"#f87171", marginBottom:12 }}>{adminError}</div>}
       {confirm && (
         <div style={{ position:"fixed", inset:0, background:"#00000088", zIndex:900,
           display:"flex", alignItems:"center", justifyContent:"center", padding:20 }}>
@@ -397,11 +409,11 @@ function InviteCodesTab() {
 
   return (
     <div>
+      <SingleUseInvites styles={S} />
       <div style={{ ...S.card, marginBottom:20 }}>
-        <div style={S.h3}>Invite Codes — 3 levels per company</div>
+        <div style={S.h3}>Legacy company codes</div>
         <div style={{ fontSize:13, color:"#6b6880", lineHeight:1.7 }}>
-          Each company has 3 invite codes — one per role level. 
-          New employees use the code matching their role to register automatically.
+          These codes cannot be used for account registration.
         </div>
       </div>
       {companies.map(c => (

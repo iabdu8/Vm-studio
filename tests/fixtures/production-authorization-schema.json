@@ -1,0 +1,5127 @@
+{
+  "captured": "2026-09-16",
+  "columns": [
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "submission_photos",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": null,
+      "column_name": "company_id",
+      "is_nullable": "NO",
+      "table_name": "company_settings",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "true",
+      "column_name": "enable_reports",
+      "is_nullable": "NO",
+      "table_name": "company_settings",
+      "table_schema": "public",
+      "udt_name": "bool"
+    },
+    {
+      "column_default": "true",
+      "column_name": "enable_chat",
+      "is_nullable": "NO",
+      "table_name": "company_settings",
+      "table_schema": "public",
+      "udt_name": "bool"
+    },
+    {
+      "column_default": "true",
+      "column_name": "enable_notifications",
+      "is_nullable": "NO",
+      "table_name": "company_settings",
+      "table_schema": "public",
+      "udt_name": "bool"
+    },
+    {
+      "column_default": "true",
+      "column_name": "enable_attachments",
+      "is_nullable": "NO",
+      "table_name": "company_settings",
+      "table_schema": "public",
+      "udt_name": "bool"
+    },
+    {
+      "column_default": "true",
+      "column_name": "enable_leaderboard",
+      "is_nullable": "NO",
+      "table_name": "company_settings",
+      "table_schema": "public",
+      "udt_name": "bool"
+    },
+    {
+      "column_default": "true",
+      "column_name": "enable_guidelines",
+      "is_nullable": "NO",
+      "table_name": "company_settings",
+      "table_schema": "public",
+      "udt_name": "bool"
+    },
+    {
+      "column_default": "10",
+      "column_name": "max_photo_upload",
+      "is_nullable": "NO",
+      "table_name": "company_settings",
+      "table_schema": "public",
+      "udt_name": "int4"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "company_settings",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "updated_at",
+      "is_nullable": "NO",
+      "table_name": "company_settings",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "gen_random_uuid()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "demo_requests",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "user_id",
+      "is_nullable": "NO",
+      "table_name": "activity_log",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "activity_log",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": null,
+      "column_name": "entity_id",
+      "is_nullable": "YES",
+      "table_name": "activity_log",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "categories",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "company_id",
+      "is_nullable": "NO",
+      "table_name": "categories",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "0",
+      "column_name": "sort_order",
+      "is_nullable": "NO",
+      "table_name": "categories",
+      "table_schema": "public",
+      "udt_name": "int4"
+    },
+    {
+      "column_default": "true",
+      "column_name": "is_active",
+      "is_nullable": "NO",
+      "table_name": "categories",
+      "table_schema": "public",
+      "udt_name": "bool"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "categories",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "updated_at",
+      "is_nullable": "NO",
+      "table_name": "categories",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "campaigns",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "company_id",
+      "is_nullable": "NO",
+      "table_name": "campaigns",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "created_by",
+      "is_nullable": "YES",
+      "table_name": "campaigns",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "date_from",
+      "is_nullable": "YES",
+      "table_name": "campaigns",
+      "table_schema": "public",
+      "udt_name": "date"
+    },
+    {
+      "column_default": null,
+      "column_name": "date_to",
+      "is_nullable": "YES",
+      "table_name": "campaigns",
+      "table_schema": "public",
+      "udt_name": "date"
+    },
+    {
+      "column_default": "true",
+      "column_name": "is_active",
+      "is_nullable": "NO",
+      "table_name": "campaigns",
+      "table_schema": "public",
+      "udt_name": "bool"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "campaigns",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": null,
+      "column_name": "file_uploaded_by",
+      "is_nullable": "YES",
+      "table_name": "campaigns",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "demo_holds",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "company_id",
+      "is_nullable": "NO",
+      "table_name": "demo_holds",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "added_by",
+      "is_nullable": "NO",
+      "table_name": "demo_holds",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "branch_id",
+      "is_nullable": "YES",
+      "table_name": "demo_holds",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "demo_holds",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "floor_walk_photos",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "floor_walk_id",
+      "is_nullable": "NO",
+      "table_name": "floor_walk_photos",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "floor_walk_photos",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "floor_walks",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "company_id",
+      "is_nullable": "NO",
+      "table_name": "floor_walks",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "added_by",
+      "is_nullable": "NO",
+      "table_name": "floor_walks",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "floor_walks",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": null,
+      "column_name": "branch_id",
+      "is_nullable": "YES",
+      "table_name": "floor_walks",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "checklist",
+      "is_nullable": "YES",
+      "table_name": "floor_walks",
+      "table_schema": "public",
+      "udt_name": "jsonb"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "floor_walk_comments",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "floor_walk_id",
+      "is_nullable": "NO",
+      "table_name": "floor_walk_comments",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "author_id",
+      "is_nullable": "NO",
+      "table_name": "floor_walk_comments",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "floor_walk_comments",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "best_branch_of_month",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "company_id",
+      "is_nullable": "NO",
+      "table_name": "best_branch_of_month",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "branch_id",
+      "is_nullable": "YES",
+      "table_name": "best_branch_of_month",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "set_by",
+      "is_nullable": "YES",
+      "table_name": "best_branch_of_month",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "updated_at",
+      "is_nullable": "NO",
+      "table_name": "best_branch_of_month",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "weekly_plans",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "company_id",
+      "is_nullable": "NO",
+      "table_name": "weekly_plans",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "branch_id",
+      "is_nullable": "NO",
+      "table_name": "weekly_plans",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "created_by",
+      "is_nullable": "YES",
+      "table_name": "weekly_plans",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "week_start",
+      "is_nullable": "NO",
+      "table_name": "weekly_plans",
+      "table_schema": "public",
+      "udt_name": "date"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "weekly_plans",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "store_visits",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "company_id",
+      "is_nullable": "NO",
+      "table_name": "store_visits",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "branch_id",
+      "is_nullable": "NO",
+      "table_name": "store_visits",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "visitor_id",
+      "is_nullable": "NO",
+      "table_name": "store_visits",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "CURRENT_DATE",
+      "column_name": "visit_date",
+      "is_nullable": "NO",
+      "table_name": "store_visits",
+      "table_schema": "public",
+      "udt_name": "date"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "store_visits",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": null,
+      "column_name": "checklist",
+      "is_nullable": "YES",
+      "table_name": "store_visits",
+      "table_schema": "public",
+      "udt_name": "jsonb"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "regions",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "company_id",
+      "is_nullable": "NO",
+      "table_name": "regions",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "0",
+      "column_name": "sort_order",
+      "is_nullable": "YES",
+      "table_name": "regions",
+      "table_schema": "public",
+      "udt_name": "int4"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "regions",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": null,
+      "column_name": "task_id",
+      "is_nullable": "NO",
+      "table_name": "task_branches",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "branch_id",
+      "is_nullable": "NO",
+      "table_name": "task_branches",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "promotions",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "company_id",
+      "is_nullable": "NO",
+      "table_name": "promotions",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "campaign_id",
+      "is_nullable": "YES",
+      "table_name": "promotions",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "created_by",
+      "is_nullable": "YES",
+      "table_name": "promotions",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "date_from",
+      "is_nullable": "NO",
+      "table_name": "promotions",
+      "table_schema": "public",
+      "udt_name": "date"
+    },
+    {
+      "column_default": null,
+      "column_name": "date_to",
+      "is_nullable": "NO",
+      "table_name": "promotions",
+      "table_schema": "public",
+      "udt_name": "date"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "promotions",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": null,
+      "column_name": "promotion_id",
+      "is_nullable": "NO",
+      "table_name": "promotion_branches",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "branch_id",
+      "is_nullable": "NO",
+      "table_name": "promotion_branches",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "visit_findings",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "visit_id",
+      "is_nullable": "NO",
+      "table_name": "visit_findings",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "task_id",
+      "is_nullable": "YES",
+      "table_name": "visit_findings",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "visit_findings",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": null,
+      "column_name": "guideline_id",
+      "is_nullable": "NO",
+      "table_name": "guideline_acks",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "user_id",
+      "is_nullable": "NO",
+      "table_name": "guideline_acks",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "acked_at",
+      "is_nullable": "NO",
+      "table_name": "guideline_acks",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "notifications",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "company_id",
+      "is_nullable": "NO",
+      "table_name": "notifications",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "user_id",
+      "is_nullable": "NO",
+      "table_name": "notifications",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "false",
+      "column_name": "is_read",
+      "is_nullable": "YES",
+      "table_name": "notifications",
+      "table_schema": "public",
+      "udt_name": "bool"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "notifications",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "weekly_plan_items",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "plan_id",
+      "is_nullable": "NO",
+      "table_name": "weekly_plan_items",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "category_id",
+      "is_nullable": "YES",
+      "table_name": "weekly_plan_items",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "day_of_week",
+      "is_nullable": "YES",
+      "table_name": "weekly_plan_items",
+      "table_schema": "public",
+      "udt_name": "int4"
+    },
+    {
+      "column_default": "0",
+      "column_name": "sort_order",
+      "is_nullable": "YES",
+      "table_name": "weekly_plan_items",
+      "table_schema": "public",
+      "udt_name": "int4"
+    },
+    {
+      "column_default": null,
+      "column_name": "assigned_staff_id",
+      "is_nullable": "YES",
+      "table_name": "weekly_plan_items",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "task_id",
+      "is_nullable": "YES",
+      "table_name": "weekly_plan_items",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "campaign_id",
+      "is_nullable": "NO",
+      "table_name": "campaign_branches",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "branch_id",
+      "is_nullable": "NO",
+      "table_name": "campaign_branches",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "updated_at",
+      "is_nullable": "YES",
+      "table_name": "campaign_branches",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": null,
+      "column_name": "file_uploaded_by",
+      "is_nullable": "YES",
+      "table_name": "campaign_branches",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "file_uploaded_at",
+      "is_nullable": "YES",
+      "table_name": "campaign_branches",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "companies",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "true",
+      "column_name": "is_active",
+      "is_nullable": "NO",
+      "table_name": "companies",
+      "table_schema": "public",
+      "udt_name": "bool"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "companies",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "updated_at",
+      "is_nullable": "NO",
+      "table_name": "companies",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "visit_comments",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "visit_id",
+      "is_nullable": "NO",
+      "table_name": "visit_comments",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "author_id",
+      "is_nullable": "NO",
+      "table_name": "visit_comments",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "visit_comments",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "push_subscriptions",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "user_id",
+      "is_nullable": "NO",
+      "table_name": "push_subscriptions",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "company_id",
+      "is_nullable": "NO",
+      "table_name": "push_subscriptions",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "push_subscriptions",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "gen_random_uuid()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "training_attendees",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "training_id",
+      "is_nullable": "YES",
+      "table_name": "training_attendees",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "user_id",
+      "is_nullable": "YES",
+      "table_name": "training_attendees",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "score",
+      "is_nullable": "YES",
+      "table_name": "training_attendees",
+      "table_schema": "public",
+      "udt_name": "numeric"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "updated_at",
+      "is_nullable": "YES",
+      "table_name": "training_attendees",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "gen_random_uuid()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "trainings",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "company_id",
+      "is_nullable": "YES",
+      "table_name": "trainings",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "date",
+      "is_nullable": "NO",
+      "table_name": "trainings",
+      "table_schema": "public",
+      "udt_name": "date"
+    },
+    {
+      "column_default": null,
+      "column_name": "created_by",
+      "is_nullable": "YES",
+      "table_name": "trainings",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "YES",
+      "table_name": "trainings",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": null,
+      "column_name": "end_date",
+      "is_nullable": "YES",
+      "table_name": "trainings",
+      "table_schema": "public",
+      "udt_name": "date"
+    },
+    {
+      "column_default": null,
+      "column_name": "branch_ids",
+      "is_nullable": "YES",
+      "table_name": "trainings",
+      "table_schema": "public",
+      "udt_name": "_uuid"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "requested_at",
+      "is_nullable": "YES",
+      "table_name": "demo_requests",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "branches",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "company_id",
+      "is_nullable": "NO",
+      "table_name": "branches",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "true",
+      "column_name": "is_active",
+      "is_nullable": "NO",
+      "table_name": "branches",
+      "table_schema": "public",
+      "udt_name": "bool"
+    },
+    {
+      "column_default": "0",
+      "column_name": "sort_order",
+      "is_nullable": "NO",
+      "table_name": "branches",
+      "table_schema": "public",
+      "udt_name": "int4"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "branches",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": null,
+      "column_name": "region_id",
+      "is_nullable": "YES",
+      "table_name": "branches",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "profiles",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "company_id",
+      "is_nullable": "YES",
+      "table_name": "profiles",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "branch_id",
+      "is_nullable": "YES",
+      "table_name": "profiles",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "true",
+      "column_name": "is_active",
+      "is_nullable": "NO",
+      "table_name": "profiles",
+      "table_schema": "public",
+      "udt_name": "bool"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "profiles",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "updated_at",
+      "is_nullable": "NO",
+      "table_name": "profiles",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "false",
+      "column_name": "is_branch_manager",
+      "is_nullable": "YES",
+      "table_name": "profiles",
+      "table_schema": "public",
+      "udt_name": "bool"
+    },
+    {
+      "column_default": null,
+      "column_name": "region_id",
+      "is_nullable": "YES",
+      "table_name": "profiles",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "subcategories",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "company_id",
+      "is_nullable": "NO",
+      "table_name": "subcategories",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "category_id",
+      "is_nullable": "NO",
+      "table_name": "subcategories",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "0",
+      "column_name": "sort_order",
+      "is_nullable": "NO",
+      "table_name": "subcategories",
+      "table_schema": "public",
+      "udt_name": "int4"
+    },
+    {
+      "column_default": "true",
+      "column_name": "is_active",
+      "is_nullable": "NO",
+      "table_name": "subcategories",
+      "table_schema": "public",
+      "udt_name": "bool"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "subcategories",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "submissions",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "company_id",
+      "is_nullable": "NO",
+      "table_name": "submissions",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "submitted_by",
+      "is_nullable": "NO",
+      "table_name": "submissions",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "branch_id",
+      "is_nullable": "YES",
+      "table_name": "submissions",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "category_id",
+      "is_nullable": "YES",
+      "table_name": "submissions",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "subcategory_id",
+      "is_nullable": "YES",
+      "table_name": "submissions",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "task_id",
+      "is_nullable": "YES",
+      "table_name": "submissions",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "score",
+      "is_nullable": "YES",
+      "table_name": "submissions",
+      "table_schema": "public",
+      "udt_name": "int4"
+    },
+    {
+      "column_default": null,
+      "column_name": "reviewed_by",
+      "is_nullable": "YES",
+      "table_name": "submissions",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "reviewed_at",
+      "is_nullable": "YES",
+      "table_name": "submissions",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "submissions",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "updated_at",
+      "is_nullable": "NO",
+      "table_name": "submissions",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "invites",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "company_id",
+      "is_nullable": "NO",
+      "table_name": "invites",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "branch_ids",
+      "is_nullable": "YES",
+      "table_name": "invites",
+      "table_schema": "public",
+      "udt_name": "_uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "created_by",
+      "is_nullable": "YES",
+      "table_name": "invites",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "used_by",
+      "is_nullable": "YES",
+      "table_name": "invites",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "used_at",
+      "is_nullable": "YES",
+      "table_name": "invites",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "invites",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": null,
+      "column_name": "expires_at",
+      "is_nullable": "YES",
+      "table_name": "invites",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "tasks",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "company_id",
+      "is_nullable": "NO",
+      "table_name": "tasks",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "category_id",
+      "is_nullable": "YES",
+      "table_name": "tasks",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "subcategory_id",
+      "is_nullable": "YES",
+      "table_name": "tasks",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "created_by",
+      "is_nullable": "NO",
+      "table_name": "tasks",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "false",
+      "column_name": "is_done",
+      "is_nullable": "NO",
+      "table_name": "tasks",
+      "table_schema": "public",
+      "udt_name": "bool"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "tasks",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "updated_at",
+      "is_nullable": "NO",
+      "table_name": "tasks",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": null,
+      "column_name": "branch_id",
+      "is_nullable": "YES",
+      "table_name": "tasks",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "target_controller_id",
+      "is_nullable": "YES",
+      "table_name": "tasks",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "due_date",
+      "is_nullable": "YES",
+      "table_name": "tasks",
+      "table_schema": "public",
+      "udt_name": "date"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "submission_photos",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "submission_id",
+      "is_nullable": "NO",
+      "table_name": "submission_photos",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "company_settings",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "false",
+      "column_name": "flagged",
+      "is_nullable": "NO",
+      "table_name": "submission_photos",
+      "table_schema": "public",
+      "udt_name": "bool"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "manager_branches",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "manager_id",
+      "is_nullable": "NO",
+      "table_name": "manager_branches",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "branch_id",
+      "is_nullable": "NO",
+      "table_name": "manager_branches",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "manager_branches",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "task_comments",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "task_id",
+      "is_nullable": "NO",
+      "table_name": "task_comments",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "author_id",
+      "is_nullable": "NO",
+      "table_name": "task_comments",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "task_comments",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "campaign_acknowledgements",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "campaign_id",
+      "is_nullable": "NO",
+      "table_name": "campaign_acknowledgements",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "acknowledged_by",
+      "is_nullable": "NO",
+      "table_name": "campaign_acknowledgements",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "acknowledged_at",
+      "is_nullable": "NO",
+      "table_name": "campaign_acknowledgements",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "guidelines",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "company_id",
+      "is_nullable": "NO",
+      "table_name": "guidelines",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "uploaded_by",
+      "is_nullable": "NO",
+      "table_name": "guidelines",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "page_count",
+      "is_nullable": "YES",
+      "table_name": "guidelines",
+      "table_schema": "public",
+      "udt_name": "int4"
+    },
+    {
+      "column_default": "true",
+      "column_name": "is_active",
+      "is_nullable": "NO",
+      "table_name": "guidelines",
+      "table_schema": "public",
+      "udt_name": "bool"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "guidelines",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": null,
+      "column_name": "campaign_id",
+      "is_nullable": "YES",
+      "table_name": "guidelines",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "false",
+      "column_name": "is_required",
+      "is_nullable": "YES",
+      "table_name": "guidelines",
+      "table_schema": "public",
+      "udt_name": "bool"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "chat_messages",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "company_id",
+      "is_nullable": "NO",
+      "table_name": "chat_messages",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "sender_id",
+      "is_nullable": "NO",
+      "table_name": "chat_messages",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "chat_messages",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": null,
+      "column_name": "branch_id",
+      "is_nullable": "YES",
+      "table_name": "chat_messages",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "campaign_comments",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "campaign_id",
+      "is_nullable": "NO",
+      "table_name": "campaign_comments",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "author_id",
+      "is_nullable": "NO",
+      "table_name": "campaign_comments",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": "now()",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "table_name": "campaign_comments",
+      "table_schema": "public",
+      "udt_name": "timestamptz"
+    },
+    {
+      "column_default": "uuid_generate_v4()",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "table_name": "activity_log",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "company_id",
+      "is_nullable": "NO",
+      "table_name": "activity_log",
+      "table_schema": "public",
+      "udt_name": "uuid"
+    },
+    {
+      "column_default": null,
+      "column_name": "attachment_url",
+      "is_nullable": "YES",
+      "table_name": "chat_messages",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "company",
+      "is_nullable": "NO",
+      "table_name": "demo_requests",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "email",
+      "is_nullable": "NO",
+      "table_name": "demo_requests",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "phone",
+      "is_nullable": "YES",
+      "table_name": "demo_requests",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "team_size",
+      "is_nullable": "YES",
+      "table_name": "demo_requests",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "attachment_type",
+      "is_nullable": "YES",
+      "table_name": "chat_messages",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": "'new'::text",
+      "column_name": "status",
+      "is_nullable": "YES",
+      "table_name": "demo_requests",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "attachment_name",
+      "is_nullable": "YES",
+      "table_name": "chat_messages",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "type",
+      "is_nullable": "NO",
+      "table_name": "notifications",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "name",
+      "is_nullable": "NO",
+      "table_name": "branches",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "city",
+      "is_nullable": "YES",
+      "table_name": "branches",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "url",
+      "is_nullable": "NO",
+      "table_name": "floor_walk_photos",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "notes",
+      "is_nullable": "YES",
+      "table_name": "store_visits",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "region",
+      "is_nullable": "YES",
+      "table_name": "branches",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "logo_url",
+      "is_nullable": "YES",
+      "table_name": "companies",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": "'#c8a96e'::text",
+      "column_name": "primary_color",
+      "is_nullable": "NO",
+      "table_name": "companies",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "full_name",
+      "is_nullable": "NO",
+      "table_name": "demo_requests",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "full_name",
+      "is_nullable": "NO",
+      "table_name": "profiles",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "avatar_initials",
+      "is_nullable": "YES",
+      "table_name": "profiles",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": "'vm'::text",
+      "column_name": "role",
+      "is_nullable": "NO",
+      "table_name": "profiles",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "employee_id",
+      "is_nullable": "YES",
+      "table_name": "profiles",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "comment",
+      "is_nullable": "YES",
+      "table_name": "floor_walk_photos",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": "'draft'::text",
+      "column_name": "status",
+      "is_nullable": "NO",
+      "table_name": "store_visits",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "title",
+      "is_nullable": "NO",
+      "table_name": "notifications",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "avatar_url",
+      "is_nullable": "YES",
+      "table_name": "profiles",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "body",
+      "is_nullable": "YES",
+      "table_name": "notifications",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "name",
+      "is_nullable": "NO",
+      "table_name": "subcategories",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "note",
+      "is_nullable": "YES",
+      "table_name": "floor_walks",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "manager",
+      "is_nullable": "YES",
+      "table_name": "floor_walks",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "date",
+      "is_nullable": "YES",
+      "table_name": "floor_walks",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "link",
+      "is_nullable": "YES",
+      "table_name": "notifications",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": "'submitted'::text",
+      "column_name": "status",
+      "is_nullable": "NO",
+      "table_name": "floor_walks",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": "'pending'::text",
+      "column_name": "status",
+      "is_nullable": "NO",
+      "table_name": "submissions",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "note",
+      "is_nullable": "YES",
+      "table_name": "submissions",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": "'#c8a96e'::text",
+      "column_name": "accent_color",
+      "is_nullable": "NO",
+      "table_name": "companies",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "name",
+      "is_nullable": "NO",
+      "table_name": "regions",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "location",
+      "is_nullable": "YES",
+      "table_name": "trainings",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "subscription",
+      "is_nullable": "NO",
+      "table_name": "push_subscriptions",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "notes",
+      "is_nullable": "YES",
+      "table_name": "trainings",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "branch_name",
+      "is_nullable": "YES",
+      "table_name": "submissions",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "category_name",
+      "is_nullable": "YES",
+      "table_name": "submissions",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "subcategory_name",
+      "is_nullable": "YES",
+      "table_name": "submissions",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "body",
+      "is_nullable": "NO",
+      "table_name": "floor_walk_comments",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "invite_code",
+      "is_nullable": "YES",
+      "table_name": "companies",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "role",
+      "is_nullable": "NO",
+      "table_name": "invites",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "code",
+      "is_nullable": "NO",
+      "table_name": "invites",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "body",
+      "is_nullable": "NO",
+      "table_name": "campaign_comments",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": "'assigned'::text",
+      "column_name": "status",
+      "is_nullable": "NO",
+      "table_name": "task_branches",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "title",
+      "is_nullable": "NO",
+      "table_name": "weekly_plan_items",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "month",
+      "is_nullable": "NO",
+      "table_name": "best_branch_of_month",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "manager_invite_code",
+      "is_nullable": "YES",
+      "table_name": "companies",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "region",
+      "is_nullable": "YES",
+      "table_name": "invites",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "action",
+      "is_nullable": "NO",
+      "table_name": "activity_log",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "detail",
+      "is_nullable": "YES",
+      "table_name": "activity_log",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "note",
+      "is_nullable": "YES",
+      "table_name": "best_branch_of_month",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "entity_type",
+      "is_nullable": "YES",
+      "table_name": "activity_log",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": "'pending'::text",
+      "column_name": "status",
+      "is_nullable": "NO",
+      "table_name": "weekly_plan_items",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "operation",
+      "is_nullable": "YES",
+      "table_name": "activity_log",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": "'all'::text",
+      "column_name": "assigned_to",
+      "is_nullable": "NO",
+      "table_name": "tasks",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "title",
+      "is_nullable": "NO",
+      "table_name": "tasks",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": "'medium'::text",
+      "column_name": "priority",
+      "is_nullable": "NO",
+      "table_name": "tasks",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": "'Today'::text",
+      "column_name": "due_label",
+      "is_nullable": "NO",
+      "table_name": "tasks",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "vmc_invite_code",
+      "is_nullable": "YES",
+      "table_name": "companies",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": "'assigned'::text",
+      "column_name": "status",
+      "is_nullable": "NO",
+      "table_name": "tasks",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": "''::text",
+      "column_name": "region",
+      "is_nullable": "NO",
+      "table_name": "best_branch_of_month",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "name",
+      "is_nullable": "NO",
+      "table_name": "promotions",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "description",
+      "is_nullable": "YES",
+      "table_name": "promotions",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "storage_path",
+      "is_nullable": "NO",
+      "table_name": "submission_photos",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "photo_type",
+      "is_nullable": "NO",
+      "table_name": "submission_photos",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "controller_invite_code",
+      "is_nullable": "YES",
+      "table_name": "companies",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "training_type",
+      "is_nullable": "YES",
+      "table_name": "trainings",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "title",
+      "is_nullable": "NO",
+      "table_name": "trainings",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "name",
+      "is_nullable": "NO",
+      "table_name": "categories",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": "'📦'::text",
+      "column_name": "icon",
+      "is_nullable": "NO",
+      "table_name": "categories",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "trainer",
+      "is_nullable": "NO",
+      "table_name": "trainings",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "body",
+      "is_nullable": "NO",
+      "table_name": "task_comments",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": "'not_started'::text",
+      "column_name": "status",
+      "is_nullable": "NO",
+      "table_name": "campaign_branches",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "body",
+      "is_nullable": "NO",
+      "table_name": "visit_comments",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "file_path",
+      "is_nullable": "YES",
+      "table_name": "campaign_branches",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "name",
+      "is_nullable": "NO",
+      "table_name": "campaigns",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "finding",
+      "is_nullable": "NO",
+      "table_name": "visit_findings",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "recommendation",
+      "is_nullable": "YES",
+      "table_name": "visit_findings",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "image_url",
+      "is_nullable": "YES",
+      "table_name": "visit_findings",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "file_type",
+      "is_nullable": "YES",
+      "table_name": "campaign_branches",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "file_path",
+      "is_nullable": "YES",
+      "table_name": "campaigns",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "file_type",
+      "is_nullable": "YES",
+      "table_name": "campaigns",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": "'pending'::text",
+      "column_name": "status",
+      "is_nullable": "YES",
+      "table_name": "training_attendees",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "title",
+      "is_nullable": "NO",
+      "table_name": "guidelines",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": "'General'::text",
+      "column_name": "category",
+      "is_nullable": "NO",
+      "table_name": "guidelines",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "storage_path",
+      "is_nullable": "YES",
+      "table_name": "guidelines",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": "'doc'::text",
+      "column_name": "file_type",
+      "is_nullable": "YES",
+      "table_name": "guidelines",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "image_path",
+      "is_nullable": "YES",
+      "table_name": "campaigns",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "region",
+      "is_nullable": "YES",
+      "table_name": "trainings",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "note",
+      "is_nullable": "YES",
+      "table_name": "training_attendees",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "name",
+      "is_nullable": "NO",
+      "table_name": "companies",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "slug",
+      "is_nullable": "NO",
+      "table_name": "companies",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "item_code",
+      "is_nullable": "NO",
+      "table_name": "demo_holds",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "note",
+      "is_nullable": "YES",
+      "table_name": "demo_holds",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "time",
+      "is_nullable": "YES",
+      "table_name": "demo_holds",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": "'team'::text",
+      "column_name": "room",
+      "is_nullable": "NO",
+      "table_name": "chat_messages",
+      "table_schema": "public",
+      "udt_name": "text"
+    },
+    {
+      "column_default": null,
+      "column_name": "body",
+      "is_nullable": "NO",
+      "table_name": "chat_messages",
+      "table_schema": "public",
+      "udt_name": "text"
+    }
+  ],
+  "constraints": [
+    {
+      "definition": "FOREIGN KEY (company_id) REFERENCES companies(id) ON DELETE CASCADE",
+      "name": "company_settings_company_id_fkey",
+      "schema": "public",
+      "table": "company_settings",
+      "type": "f"
+    },
+    {
+      "definition": "UNIQUE (company_id)",
+      "name": "company_settings_company_id_key",
+      "schema": "public",
+      "table": "company_settings",
+      "type": "u"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "company_settings_pkey",
+      "schema": "public",
+      "table": "company_settings",
+      "type": "p"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "demo_requests_pkey",
+      "schema": "public",
+      "table": "demo_requests",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (company_id) REFERENCES companies(id) ON DELETE CASCADE",
+      "name": "branches_company_id_fkey",
+      "schema": "public",
+      "table": "branches",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "branches_pkey",
+      "schema": "public",
+      "table": "branches",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (region_id) REFERENCES regions(id)",
+      "name": "branches_region_id_fkey",
+      "schema": "public",
+      "table": "branches",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (branch_id) REFERENCES branches(id) ON DELETE SET NULL",
+      "name": "profiles_branch_id_fkey",
+      "schema": "public",
+      "table": "profiles",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (company_id) REFERENCES companies(id) ON DELETE SET NULL",
+      "name": "profiles_company_id_fkey",
+      "schema": "public",
+      "table": "profiles",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (id) REFERENCES auth.users(id) ON DELETE CASCADE",
+      "name": "profiles_id_fkey",
+      "schema": "public",
+      "table": "profiles",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "profiles_pkey",
+      "schema": "public",
+      "table": "profiles",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (region_id) REFERENCES regions(id)",
+      "name": "profiles_region_id_fkey",
+      "schema": "public",
+      "table": "profiles",
+      "type": "f"
+    },
+    {
+      "definition": "CHECK ((role = ANY (ARRAY['super_admin'::text, 'manager'::text, 'area_manager'::text, 'store_manager'::text, 'vm'::text])))",
+      "name": "profiles_role_check",
+      "schema": "public",
+      "table": "profiles",
+      "type": "c"
+    },
+    {
+      "definition": "FOREIGN KEY (category_id) REFERENCES categories(id) ON DELETE CASCADE",
+      "name": "subcategories_category_id_fkey",
+      "schema": "public",
+      "table": "subcategories",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (company_id) REFERENCES companies(id) ON DELETE CASCADE",
+      "name": "subcategories_company_id_fkey",
+      "schema": "public",
+      "table": "subcategories",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "subcategories_pkey",
+      "schema": "public",
+      "table": "subcategories",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (branch_id) REFERENCES branches(id) ON DELETE SET NULL",
+      "name": "submissions_branch_id_fkey",
+      "schema": "public",
+      "table": "submissions",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (category_id) REFERENCES categories(id) ON DELETE SET NULL",
+      "name": "submissions_category_id_fkey",
+      "schema": "public",
+      "table": "submissions",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (company_id) REFERENCES companies(id) ON DELETE CASCADE",
+      "name": "submissions_company_id_fkey",
+      "schema": "public",
+      "table": "submissions",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "submissions_pkey",
+      "schema": "public",
+      "table": "submissions",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (reviewed_by) REFERENCES profiles(id)",
+      "name": "submissions_reviewed_by_fkey",
+      "schema": "public",
+      "table": "submissions",
+      "type": "f"
+    },
+    {
+      "definition": "CHECK (((score >= 0) AND (score <= 100)))",
+      "name": "submissions_score_check",
+      "schema": "public",
+      "table": "submissions",
+      "type": "c"
+    },
+    {
+      "definition": "CHECK ((status = ANY (ARRAY['draft'::text, 'pending'::text, 'under_review'::text, 'approved'::text, 'rejected'::text, 'revision'::text])))",
+      "name": "submissions_status_check",
+      "schema": "public",
+      "table": "submissions",
+      "type": "c"
+    },
+    {
+      "definition": "FOREIGN KEY (subcategory_id) REFERENCES subcategories(id) ON DELETE SET NULL",
+      "name": "submissions_subcategory_id_fkey",
+      "schema": "public",
+      "table": "submissions",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (submitted_by) REFERENCES profiles(id)",
+      "name": "submissions_submitted_by_fkey",
+      "schema": "public",
+      "table": "submissions",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (task_id) REFERENCES tasks(id) ON DELETE SET NULL",
+      "name": "submissions_task_id_fkey",
+      "schema": "public",
+      "table": "submissions",
+      "type": "f"
+    },
+    {
+      "definition": "UNIQUE (code)",
+      "name": "invites_code_key",
+      "schema": "public",
+      "table": "invites",
+      "type": "u"
+    },
+    {
+      "definition": "FOREIGN KEY (company_id) REFERENCES companies(id) ON DELETE CASCADE",
+      "name": "invites_company_id_fkey",
+      "schema": "public",
+      "table": "invites",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (created_by) REFERENCES profiles(id)",
+      "name": "invites_created_by_fkey",
+      "schema": "public",
+      "table": "invites",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "invites_pkey",
+      "schema": "public",
+      "table": "invites",
+      "type": "p"
+    },
+    {
+      "definition": "CHECK ((role = ANY (ARRAY['vm'::text, 'area_manager'::text, 'store_manager'::text])))",
+      "name": "invites_role_check",
+      "schema": "public",
+      "table": "invites",
+      "type": "c"
+    },
+    {
+      "definition": "FOREIGN KEY (used_by) REFERENCES profiles(id)",
+      "name": "invites_used_by_fkey",
+      "schema": "public",
+      "table": "invites",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (branch_id) REFERENCES branches(id)",
+      "name": "tasks_branch_id_fkey",
+      "schema": "public",
+      "table": "tasks",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (category_id) REFERENCES categories(id) ON DELETE SET NULL",
+      "name": "tasks_category_id_fkey",
+      "schema": "public",
+      "table": "tasks",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (company_id) REFERENCES companies(id) ON DELETE CASCADE",
+      "name": "tasks_company_id_fkey",
+      "schema": "public",
+      "table": "tasks",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (created_by) REFERENCES profiles(id)",
+      "name": "tasks_created_by_fkey",
+      "schema": "public",
+      "table": "tasks",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "tasks_pkey",
+      "schema": "public",
+      "table": "tasks",
+      "type": "p"
+    },
+    {
+      "definition": "CHECK ((priority = ANY (ARRAY['high'::text, 'medium'::text, 'low'::text])))",
+      "name": "tasks_priority_check",
+      "schema": "public",
+      "table": "tasks",
+      "type": "c"
+    },
+    {
+      "definition": "CHECK ((status = ANY (ARRAY['draft'::text, 'assigned'::text, 'in_progress'::text, 'submitted'::text, 'approved'::text, 'rejected'::text])))",
+      "name": "tasks_status_check",
+      "schema": "public",
+      "table": "tasks",
+      "type": "c"
+    },
+    {
+      "definition": "FOREIGN KEY (subcategory_id) REFERENCES subcategories(id) ON DELETE SET NULL",
+      "name": "tasks_subcategory_id_fkey",
+      "schema": "public",
+      "table": "tasks",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (target_controller_id) REFERENCES profiles(id) ON DELETE SET NULL",
+      "name": "tasks_target_controller_id_fkey",
+      "schema": "public",
+      "table": "tasks",
+      "type": "f"
+    },
+    {
+      "definition": "CHECK ((photo_type = ANY (ARRAY['before'::text, 'after'::text])))",
+      "name": "submission_photos_photo_type_check",
+      "schema": "public",
+      "table": "submission_photos",
+      "type": "c"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "submission_photos_pkey",
+      "schema": "public",
+      "table": "submission_photos",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (submission_id) REFERENCES submissions(id) ON DELETE CASCADE",
+      "name": "submission_photos_submission_id_fkey",
+      "schema": "public",
+      "table": "submission_photos",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (branch_id) REFERENCES branches(id) ON DELETE CASCADE",
+      "name": "manager_branches_branch_id_fkey",
+      "schema": "public",
+      "table": "manager_branches",
+      "type": "f"
+    },
+    {
+      "definition": "UNIQUE (manager_id, branch_id)",
+      "name": "manager_branches_manager_id_branch_id_key",
+      "schema": "public",
+      "table": "manager_branches",
+      "type": "u"
+    },
+    {
+      "definition": "FOREIGN KEY (manager_id) REFERENCES profiles(id) ON DELETE CASCADE",
+      "name": "manager_branches_manager_id_fkey",
+      "schema": "public",
+      "table": "manager_branches",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "manager_branches_pkey",
+      "schema": "public",
+      "table": "manager_branches",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (author_id) REFERENCES profiles(id)",
+      "name": "task_comments_author_id_fkey",
+      "schema": "public",
+      "table": "task_comments",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "task_comments_pkey",
+      "schema": "public",
+      "table": "task_comments",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (task_id) REFERENCES tasks(id) ON DELETE CASCADE",
+      "name": "task_comments_task_id_fkey",
+      "schema": "public",
+      "table": "task_comments",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (acknowledged_by) REFERENCES profiles(id)",
+      "name": "campaign_acknowledgements_acknowledged_by_fkey",
+      "schema": "public",
+      "table": "campaign_acknowledgements",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (campaign_id) REFERENCES campaigns(id) ON DELETE CASCADE",
+      "name": "campaign_acknowledgements_campaign_id_fkey",
+      "schema": "public",
+      "table": "campaign_acknowledgements",
+      "type": "f"
+    },
+    {
+      "definition": "UNIQUE (campaign_id)",
+      "name": "campaign_acknowledgements_campaign_id_key",
+      "schema": "public",
+      "table": "campaign_acknowledgements",
+      "type": "u"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "campaign_acknowledgements_pkey",
+      "schema": "public",
+      "table": "campaign_acknowledgements",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (campaign_id) REFERENCES campaigns(id)",
+      "name": "guidelines_campaign_id_fkey",
+      "schema": "public",
+      "table": "guidelines",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (company_id) REFERENCES companies(id) ON DELETE CASCADE",
+      "name": "guidelines_company_id_fkey",
+      "schema": "public",
+      "table": "guidelines",
+      "type": "f"
+    },
+    {
+      "definition": "CHECK ((file_type = ANY (ARRAY['doc'::text, 'pdf'::text, 'img'::text])))",
+      "name": "guidelines_file_type_check",
+      "schema": "public",
+      "table": "guidelines",
+      "type": "c"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "guidelines_pkey",
+      "schema": "public",
+      "table": "guidelines",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (uploaded_by) REFERENCES profiles(id)",
+      "name": "guidelines_uploaded_by_fkey",
+      "schema": "public",
+      "table": "guidelines",
+      "type": "f"
+    },
+    {
+      "definition": "CHECK ((attachment_type = ANY (ARRAY['image'::text, 'file'::text])))",
+      "name": "chat_messages_attachment_type_check",
+      "schema": "public",
+      "table": "chat_messages",
+      "type": "c"
+    },
+    {
+      "definition": "FOREIGN KEY (branch_id) REFERENCES branches(id)",
+      "name": "chat_messages_branch_id_fkey",
+      "schema": "public",
+      "table": "chat_messages",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (company_id) REFERENCES companies(id) ON DELETE CASCADE",
+      "name": "chat_messages_company_id_fkey",
+      "schema": "public",
+      "table": "chat_messages",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "chat_messages_pkey",
+      "schema": "public",
+      "table": "chat_messages",
+      "type": "p"
+    },
+    {
+      "definition": "CHECK ((room = ANY (ARRAY['team'::text, 'managers'::text])))",
+      "name": "chat_messages_room_check",
+      "schema": "public",
+      "table": "chat_messages",
+      "type": "c"
+    },
+    {
+      "definition": "FOREIGN KEY (sender_id) REFERENCES profiles(id)",
+      "name": "chat_messages_sender_id_fkey",
+      "schema": "public",
+      "table": "chat_messages",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (author_id) REFERENCES profiles(id)",
+      "name": "campaign_comments_author_id_fkey",
+      "schema": "public",
+      "table": "campaign_comments",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (campaign_id) REFERENCES campaigns(id) ON DELETE CASCADE",
+      "name": "campaign_comments_campaign_id_fkey",
+      "schema": "public",
+      "table": "campaign_comments",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "campaign_comments_pkey",
+      "schema": "public",
+      "table": "campaign_comments",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (company_id) REFERENCES companies(id) ON DELETE CASCADE",
+      "name": "activity_log_company_id_fkey",
+      "schema": "public",
+      "table": "activity_log",
+      "type": "f"
+    },
+    {
+      "definition": "CHECK (((operation = ANY (ARRAY['create'::text, 'update'::text, 'delete'::text, 'approve'::text, 'reject'::text])) OR (operation IS NULL)))",
+      "name": "activity_log_operation_check",
+      "schema": "public",
+      "table": "activity_log",
+      "type": "c"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "activity_log_pkey",
+      "schema": "public",
+      "table": "activity_log",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (user_id) REFERENCES profiles(id)",
+      "name": "activity_log_user_id_fkey",
+      "schema": "public",
+      "table": "activity_log",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (company_id) REFERENCES companies(id) ON DELETE CASCADE",
+      "name": "categories_company_id_fkey",
+      "schema": "public",
+      "table": "categories",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "categories_pkey",
+      "schema": "public",
+      "table": "categories",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (company_id) REFERENCES companies(id) ON DELETE CASCADE",
+      "name": "campaigns_company_id_fkey",
+      "schema": "public",
+      "table": "campaigns",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (created_by) REFERENCES profiles(id)",
+      "name": "campaigns_created_by_fkey",
+      "schema": "public",
+      "table": "campaigns",
+      "type": "f"
+    },
+    {
+      "definition": "CHECK ((file_type = ANY (ARRAY['pdf'::text, 'ppt'::text])))",
+      "name": "campaigns_file_type_check",
+      "schema": "public",
+      "table": "campaigns",
+      "type": "c"
+    },
+    {
+      "definition": "FOREIGN KEY (file_uploaded_by) REFERENCES profiles(id)",
+      "name": "campaigns_file_uploaded_by_fkey",
+      "schema": "public",
+      "table": "campaigns",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "campaigns_pkey",
+      "schema": "public",
+      "table": "campaigns",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (added_by) REFERENCES profiles(id)",
+      "name": "demo_holds_added_by_fkey",
+      "schema": "public",
+      "table": "demo_holds",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (branch_id) REFERENCES branches(id)",
+      "name": "demo_holds_branch_id_fkey",
+      "schema": "public",
+      "table": "demo_holds",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (company_id) REFERENCES companies(id) ON DELETE CASCADE",
+      "name": "demo_holds_company_id_fkey",
+      "schema": "public",
+      "table": "demo_holds",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "demo_holds_pkey",
+      "schema": "public",
+      "table": "demo_holds",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (floor_walk_id) REFERENCES floor_walks(id) ON DELETE CASCADE",
+      "name": "floor_walk_photos_floor_walk_id_fkey",
+      "schema": "public",
+      "table": "floor_walk_photos",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "floor_walk_photos_pkey",
+      "schema": "public",
+      "table": "floor_walk_photos",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (added_by) REFERENCES profiles(id)",
+      "name": "floor_walks_added_by_fkey",
+      "schema": "public",
+      "table": "floor_walks",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (branch_id) REFERENCES branches(id) ON DELETE SET NULL",
+      "name": "floor_walks_branch_id_fkey",
+      "schema": "public",
+      "table": "floor_walks",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (company_id) REFERENCES companies(id) ON DELETE CASCADE",
+      "name": "floor_walks_company_id_fkey",
+      "schema": "public",
+      "table": "floor_walks",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "floor_walks_pkey",
+      "schema": "public",
+      "table": "floor_walks",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (author_id) REFERENCES profiles(id)",
+      "name": "floor_walk_comments_author_id_fkey",
+      "schema": "public",
+      "table": "floor_walk_comments",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (floor_walk_id) REFERENCES floor_walks(id) ON DELETE CASCADE",
+      "name": "floor_walk_comments_floor_walk_id_fkey",
+      "schema": "public",
+      "table": "floor_walk_comments",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "floor_walk_comments_pkey",
+      "schema": "public",
+      "table": "floor_walk_comments",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (branch_id) REFERENCES branches(id) ON DELETE SET NULL",
+      "name": "best_branch_of_month_branch_id_fkey",
+      "schema": "public",
+      "table": "best_branch_of_month",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (company_id) REFERENCES companies(id) ON DELETE CASCADE",
+      "name": "best_branch_of_month_company_id_fkey",
+      "schema": "public",
+      "table": "best_branch_of_month",
+      "type": "f"
+    },
+    {
+      "definition": "UNIQUE (company_id, month, region)",
+      "name": "best_branch_of_month_company_month_region_key",
+      "schema": "public",
+      "table": "best_branch_of_month",
+      "type": "u"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "best_branch_of_month_pkey",
+      "schema": "public",
+      "table": "best_branch_of_month",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (set_by) REFERENCES profiles(id)",
+      "name": "best_branch_of_month_set_by_fkey",
+      "schema": "public",
+      "table": "best_branch_of_month",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (branch_id) REFERENCES branches(id) ON DELETE CASCADE",
+      "name": "weekly_plans_branch_id_fkey",
+      "schema": "public",
+      "table": "weekly_plans",
+      "type": "f"
+    },
+    {
+      "definition": "UNIQUE (branch_id, week_start)",
+      "name": "weekly_plans_branch_id_week_start_key",
+      "schema": "public",
+      "table": "weekly_plans",
+      "type": "u"
+    },
+    {
+      "definition": "FOREIGN KEY (company_id) REFERENCES companies(id) ON DELETE CASCADE",
+      "name": "weekly_plans_company_id_fkey",
+      "schema": "public",
+      "table": "weekly_plans",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (created_by) REFERENCES profiles(id)",
+      "name": "weekly_plans_created_by_fkey",
+      "schema": "public",
+      "table": "weekly_plans",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "weekly_plans_pkey",
+      "schema": "public",
+      "table": "weekly_plans",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (branch_id) REFERENCES branches(id)",
+      "name": "store_visits_branch_id_fkey",
+      "schema": "public",
+      "table": "store_visits",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (company_id) REFERENCES companies(id) ON DELETE CASCADE",
+      "name": "store_visits_company_id_fkey",
+      "schema": "public",
+      "table": "store_visits",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "store_visits_pkey",
+      "schema": "public",
+      "table": "store_visits",
+      "type": "p"
+    },
+    {
+      "definition": "CHECK ((status = ANY (ARRAY['draft'::text, 'submitted'::text, 'reviewed'::text, 'closed'::text])))",
+      "name": "store_visits_status_check",
+      "schema": "public",
+      "table": "store_visits",
+      "type": "c"
+    },
+    {
+      "definition": "FOREIGN KEY (visitor_id) REFERENCES profiles(id)",
+      "name": "store_visits_visitor_id_fkey",
+      "schema": "public",
+      "table": "store_visits",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (company_id) REFERENCES companies(id) ON DELETE CASCADE",
+      "name": "regions_company_id_fkey",
+      "schema": "public",
+      "table": "regions",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "regions_pkey",
+      "schema": "public",
+      "table": "regions",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (branch_id) REFERENCES branches(id) ON DELETE CASCADE",
+      "name": "task_branches_branch_id_fkey",
+      "schema": "public",
+      "table": "task_branches",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (task_id, branch_id)",
+      "name": "task_branches_pkey",
+      "schema": "public",
+      "table": "task_branches",
+      "type": "p"
+    },
+    {
+      "definition": "CHECK ((status = ANY (ARRAY['assigned'::text, 'in_progress'::text, 'submitted'::text, 'approved'::text, 'rejected'::text])))",
+      "name": "task_branches_status_check",
+      "schema": "public",
+      "table": "task_branches",
+      "type": "c"
+    },
+    {
+      "definition": "FOREIGN KEY (task_id) REFERENCES tasks(id) ON DELETE CASCADE",
+      "name": "task_branches_task_id_fkey",
+      "schema": "public",
+      "table": "task_branches",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (campaign_id) REFERENCES campaigns(id) ON DELETE SET NULL",
+      "name": "promotions_campaign_id_fkey",
+      "schema": "public",
+      "table": "promotions",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (company_id) REFERENCES companies(id) ON DELETE CASCADE",
+      "name": "promotions_company_id_fkey",
+      "schema": "public",
+      "table": "promotions",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (created_by) REFERENCES profiles(id)",
+      "name": "promotions_created_by_fkey",
+      "schema": "public",
+      "table": "promotions",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "promotions_pkey",
+      "schema": "public",
+      "table": "promotions",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (branch_id) REFERENCES branches(id) ON DELETE CASCADE",
+      "name": "promotion_branches_branch_id_fkey",
+      "schema": "public",
+      "table": "promotion_branches",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (promotion_id, branch_id)",
+      "name": "promotion_branches_pkey",
+      "schema": "public",
+      "table": "promotion_branches",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (promotion_id) REFERENCES promotions(id) ON DELETE CASCADE",
+      "name": "promotion_branches_promotion_id_fkey",
+      "schema": "public",
+      "table": "promotion_branches",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "visit_findings_pkey",
+      "schema": "public",
+      "table": "visit_findings",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (task_id) REFERENCES tasks(id)",
+      "name": "visit_findings_task_id_fkey",
+      "schema": "public",
+      "table": "visit_findings",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (visit_id) REFERENCES store_visits(id) ON DELETE CASCADE",
+      "name": "visit_findings_visit_id_fkey",
+      "schema": "public",
+      "table": "visit_findings",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (guideline_id) REFERENCES guidelines(id) ON DELETE CASCADE",
+      "name": "guideline_acks_guideline_id_fkey",
+      "schema": "public",
+      "table": "guideline_acks",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (guideline_id, user_id)",
+      "name": "guideline_acks_pkey",
+      "schema": "public",
+      "table": "guideline_acks",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (user_id) REFERENCES profiles(id) ON DELETE CASCADE",
+      "name": "guideline_acks_user_id_fkey",
+      "schema": "public",
+      "table": "guideline_acks",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (company_id) REFERENCES companies(id) ON DELETE CASCADE",
+      "name": "notifications_company_id_fkey",
+      "schema": "public",
+      "table": "notifications",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "notifications_pkey",
+      "schema": "public",
+      "table": "notifications",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (user_id) REFERENCES profiles(id) ON DELETE CASCADE",
+      "name": "notifications_user_id_fkey",
+      "schema": "public",
+      "table": "notifications",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (assigned_staff_id) REFERENCES profiles(id)",
+      "name": "weekly_plan_items_assigned_staff_id_fkey",
+      "schema": "public",
+      "table": "weekly_plan_items",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (category_id) REFERENCES categories(id)",
+      "name": "weekly_plan_items_category_id_fkey",
+      "schema": "public",
+      "table": "weekly_plan_items",
+      "type": "f"
+    },
+    {
+      "definition": "CHECK (((day_of_week >= 0) AND (day_of_week <= 6)))",
+      "name": "weekly_plan_items_day_of_week_check",
+      "schema": "public",
+      "table": "weekly_plan_items",
+      "type": "c"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "weekly_plan_items_pkey",
+      "schema": "public",
+      "table": "weekly_plan_items",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (plan_id) REFERENCES weekly_plans(id) ON DELETE CASCADE",
+      "name": "weekly_plan_items_plan_id_fkey",
+      "schema": "public",
+      "table": "weekly_plan_items",
+      "type": "f"
+    },
+    {
+      "definition": "CHECK ((status = ANY (ARRAY['pending'::text, 'in_progress'::text, 'done'::text])))",
+      "name": "weekly_plan_items_status_check",
+      "schema": "public",
+      "table": "weekly_plan_items",
+      "type": "c"
+    },
+    {
+      "definition": "FOREIGN KEY (task_id) REFERENCES tasks(id) ON DELETE SET NULL",
+      "name": "weekly_plan_items_task_id_fkey",
+      "schema": "public",
+      "table": "weekly_plan_items",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (branch_id) REFERENCES branches(id) ON DELETE CASCADE",
+      "name": "campaign_branches_branch_id_fkey",
+      "schema": "public",
+      "table": "campaign_branches",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (campaign_id) REFERENCES campaigns(id) ON DELETE CASCADE",
+      "name": "campaign_branches_campaign_id_fkey",
+      "schema": "public",
+      "table": "campaign_branches",
+      "type": "f"
+    },
+    {
+      "definition": "CHECK ((file_type = ANY (ARRAY['pdf'::text, 'ppt'::text])))",
+      "name": "campaign_branches_file_type_check",
+      "schema": "public",
+      "table": "campaign_branches",
+      "type": "c"
+    },
+    {
+      "definition": "FOREIGN KEY (file_uploaded_by) REFERENCES profiles(id)",
+      "name": "campaign_branches_file_uploaded_by_fkey",
+      "schema": "public",
+      "table": "campaign_branches",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (campaign_id, branch_id)",
+      "name": "campaign_branches_pkey",
+      "schema": "public",
+      "table": "campaign_branches",
+      "type": "p"
+    },
+    {
+      "definition": "CHECK ((status = ANY (ARRAY['not_started'::text, 'in_progress'::text, 'completed'::text])))",
+      "name": "campaign_branches_status_check",
+      "schema": "public",
+      "table": "campaign_branches",
+      "type": "c"
+    },
+    {
+      "definition": "UNIQUE (controller_invite_code)",
+      "name": "companies_controller_invite_code_key",
+      "schema": "public",
+      "table": "companies",
+      "type": "u"
+    },
+    {
+      "definition": "UNIQUE (invite_code)",
+      "name": "companies_invite_code_key",
+      "schema": "public",
+      "table": "companies",
+      "type": "u"
+    },
+    {
+      "definition": "UNIQUE (manager_invite_code)",
+      "name": "companies_manager_invite_code_key",
+      "schema": "public",
+      "table": "companies",
+      "type": "u"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "companies_pkey",
+      "schema": "public",
+      "table": "companies",
+      "type": "p"
+    },
+    {
+      "definition": "UNIQUE (slug)",
+      "name": "companies_slug_key",
+      "schema": "public",
+      "table": "companies",
+      "type": "u"
+    },
+    {
+      "definition": "FOREIGN KEY (author_id) REFERENCES profiles(id)",
+      "name": "visit_comments_author_id_fkey",
+      "schema": "public",
+      "table": "visit_comments",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "visit_comments_pkey",
+      "schema": "public",
+      "table": "visit_comments",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (visit_id) REFERENCES store_visits(id) ON DELETE CASCADE",
+      "name": "visit_comments_visit_id_fkey",
+      "schema": "public",
+      "table": "visit_comments",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (company_id) REFERENCES companies(id) ON DELETE CASCADE",
+      "name": "push_subscriptions_company_id_fkey",
+      "schema": "public",
+      "table": "push_subscriptions",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "push_subscriptions_pkey",
+      "schema": "public",
+      "table": "push_subscriptions",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (user_id) REFERENCES profiles(id) ON DELETE CASCADE",
+      "name": "push_subscriptions_user_id_fkey",
+      "schema": "public",
+      "table": "push_subscriptions",
+      "type": "f"
+    },
+    {
+      "definition": "UNIQUE (user_id)",
+      "name": "push_subscriptions_user_id_key",
+      "schema": "public",
+      "table": "push_subscriptions",
+      "type": "u"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "training_attendees_pkey",
+      "schema": "public",
+      "table": "training_attendees",
+      "type": "p"
+    },
+    {
+      "definition": "FOREIGN KEY (training_id) REFERENCES trainings(id) ON DELETE CASCADE",
+      "name": "training_attendees_training_id_fkey",
+      "schema": "public",
+      "table": "training_attendees",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (user_id) REFERENCES profiles(id) ON DELETE CASCADE",
+      "name": "training_attendees_user_id_fkey",
+      "schema": "public",
+      "table": "training_attendees",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (company_id) REFERENCES companies(id) ON DELETE CASCADE",
+      "name": "trainings_company_id_fkey",
+      "schema": "public",
+      "table": "trainings",
+      "type": "f"
+    },
+    {
+      "definition": "FOREIGN KEY (created_by) REFERENCES profiles(id)",
+      "name": "trainings_created_by_fkey",
+      "schema": "public",
+      "table": "trainings",
+      "type": "f"
+    },
+    {
+      "definition": "PRIMARY KEY (id)",
+      "name": "trainings_pkey",
+      "schema": "public",
+      "table": "trainings",
+      "type": "p"
+    }
+  ],
+  "functions": [
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": [
+        "search_path=pg_catalog"
+      ],
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.rls_auto_enable()\n RETURNS event_trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'pg_catalog'\nAS $function$\nDECLARE\n  cmd record;\nBEGIN\n  FOR cmd IN\n    SELECT *\n    FROM pg_event_trigger_ddl_commands()\n    WHERE command_tag IN ('CREATE TABLE', 'CREATE TABLE AS', 'SELECT INTO')\n      AND object_type IN ('table','partitioned table')\n  LOOP\n     IF cmd.schema_name IS NOT NULL AND cmd.schema_name IN ('public') AND cmd.schema_name NOT IN ('pg_catalog','information_schema') AND cmd.schema_name NOT LIKE 'pg_toast%' AND cmd.schema_name NOT LIKE 'pg_temp%' THEN\n      BEGIN\n        EXECUTE format('alter table if exists %s enable row level security', cmd.object_identity);\n        RAISE LOG 'rls_auto_enable: enabled RLS on %', cmd.object_identity;\n      EXCEPTION\n        WHEN OTHERS THEN\n          RAISE LOG 'rls_auto_enable: failed to enable RLS on %', cmd.object_identity;\n      END;\n     ELSE\n        RAISE LOG 'rls_auto_enable: skip % (either system schema or not in enforced list: %.)', cmd.object_identity, cmd.schema_name;\n     END IF;\n  END LOOP;\nEND;\n$function$\n",
+      "identity": "",
+      "name": "rls_auto_enable",
+      "owner": "postgres",
+      "result": "event_trigger",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": null,
+      "definer": false,
+      "definition": "CREATE OR REPLACE FUNCTION public.set_updated_at()\n RETURNS trigger\n LANGUAGE plpgsql\nAS $function$\r\nbegin\r\n  new.updated_at = now();\r\n  return new;\r\nend;\r\n$function$\n",
+      "identity": "",
+      "name": "set_updated_at",
+      "owner": "postgres",
+      "result": "trigger",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.handle_new_user()\n RETURNS trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\nbegin\n  insert into public.profiles (id, full_name, avatar_initials, role, company_id, branch_id, is_active)\n  values (\n    new.id,\n    coalesce(new.raw_user_meta_data->>'full_name', new.email),\n    upper(left(coalesce(new.raw_user_meta_data->>'full_name', new.email), 2)),\n    'vm',\n    null,\n    null,\n    false\n  )\n  on conflict (id) do nothing;\n  return new;\nend;\n$function$\n",
+      "identity": "",
+      "name": "handle_new_user",
+      "owner": "postgres",
+      "result": "trigger",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": null,
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.my_company_id()\n RETURNS uuid\n LANGUAGE sql\n STABLE SECURITY DEFINER\nAS $function$\r\n  select company_id from public.profiles where id = auth.uid();\r\n$function$\n",
+      "identity": "",
+      "name": "my_company_id",
+      "owner": "postgres",
+      "result": "uuid",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": null,
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.my_role()\n RETURNS text\n LANGUAGE sql\n STABLE SECURITY DEFINER\nAS $function$\r\n  select role from public.profiles where id = auth.uid();\r\n$function$\n",
+      "identity": "",
+      "name": "my_role",
+      "owner": "postgres",
+      "result": "text",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": null,
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.is_super_admin()\n RETURNS boolean\n LANGUAGE sql\n STABLE SECURITY DEFINER\nAS $function$\r\n  select exists (\r\n    select 1 from public.profiles\r\n    where id = auth.uid() and role = 'super_admin'\r\n  );\r\n$function$\n",
+      "identity": "",
+      "name": "is_super_admin",
+      "owner": "postgres",
+      "result": "boolean",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": null,
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.is_manager()\n RETURNS boolean\n LANGUAGE sql\n STABLE SECURITY DEFINER\nAS $function$\r\n  select exists (\r\n    select 1 from public.profiles\r\n    where id = auth.uid() and role in ('manager','super_admin')\r\n  );\r\n$function$\n",
+      "identity": "",
+      "name": "is_manager",
+      "owner": "postgres",
+      "result": "boolean",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": null,
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.get_my_role()\n RETURNS text\n LANGUAGE sql\n STABLE SECURITY DEFINER\nAS $function$\r\n  select role from public.profiles where id = auth.uid();\r\n$function$\n",
+      "identity": "",
+      "name": "get_my_role",
+      "owner": "postgres",
+      "result": "text",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": null,
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.get_my_company()\n RETURNS uuid\n LANGUAGE sql\n STABLE SECURITY DEFINER\nAS $function$\r\n  select company_id from public.profiles where id = auth.uid();\r\n$function$\n",
+      "identity": "",
+      "name": "get_my_company",
+      "owner": "postgres",
+      "result": "uuid",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": null,
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.is_controller()\n RETURNS boolean\n LANGUAGE sql\n STABLE SECURITY DEFINER\nAS $function$\r\n  select exists (\r\n    select 1 from public.profiles\r\n    where id = auth.uid() and role = 'store_manager'\r\n  );\r\n$function$\n",
+      "identity": "",
+      "name": "is_controller",
+      "owner": "postgres",
+      "result": "boolean",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.is_area_manager()\n RETURNS boolean\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\n  select exists (\n    select 1 from public.profiles\n    where id = auth.uid() and role = 'area_manager' and is_active = true\n  );\n$function$\n",
+      "identity": "",
+      "name": "is_area_manager",
+      "owner": "postgres",
+      "result": "boolean",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": null,
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.my_managed_branch_ids()\n RETURNS SETOF uuid\n LANGUAGE sql\n STABLE SECURITY DEFINER\nAS $function$\r\n  select branch_id from public.manager_branches where manager_id = auth.uid();\r\n$function$\n",
+      "identity": "",
+      "name": "my_managed_branch_ids",
+      "owner": "postgres",
+      "result": "SETOF uuid",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.lookup_company_by_code(p_code text)\n RETURNS TABLE(id uuid, name text, logo_url text, accent_color text, role text)\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\r\n  select id, name, logo_url, accent_color,\r\n    case\r\n      when invite_code = p_code then 'vm'\r\n      when vmc_invite_code = p_code then 'manager'\r\n      when controller_invite_code = p_code then 'store_manager'\r\n      when manager_invite_code = p_code then 'area_manager'\r\n    end as role\r\n  from public.companies\r\n  where invite_code = p_code or vmc_invite_code = p_code\r\n     or controller_invite_code = p_code or manager_invite_code = p_code\r\n  limit 1;\r\n$function$\n",
+      "identity": "p_code text",
+      "name": "lookup_company_by_code",
+      "owner": "postgres",
+      "result": "TABLE(id uuid, name text, logo_url text, accent_color text, role text)",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.lookup_active_branches(p_company_id uuid)\n RETURNS TABLE(id uuid, name text)\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\r\n  select id, name from public.branches\r\n  where company_id = p_company_id and is_active = true\r\n  order by sort_order;\r\n$function$\n",
+      "identity": "p_company_id uuid",
+      "name": "lookup_active_branches",
+      "owner": "postgres",
+      "result": "TABLE(id uuid, name text)",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.lookup_branches_by_region(p_company_id uuid, p_region text)\n RETURNS TABLE(id uuid, name text)\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\r\n  select id, name from public.branches\r\n  where company_id = p_company_id\r\n    and is_active = true\r\n    and lower(trim(region)) = any(\r\n      select lower(trim(x)) from unnest(string_to_array(p_region, ',')) as x\r\n    )\r\n  order by sort_order;\r\n$function$\n",
+      "identity": "p_company_id uuid, p_region text",
+      "name": "lookup_branches_by_region",
+      "owner": "postgres",
+      "result": "TABLE(id uuid, name text)",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.lookup_regions(p_company_id uuid)\n RETURNS TABLE(region text)\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\r\n  select min(trim(region)) as region\r\n  from public.branches\r\n  where company_id = p_company_id and is_active = true and region is not null and trim(region) <> ''\r\n  group by lower(trim(region))\r\n  order by 1;\r\n$function$\n",
+      "identity": "p_company_id uuid",
+      "name": "lookup_regions",
+      "owner": "postgres",
+      "result": "TABLE(region text)",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.is_head_vm()\n RETURNS boolean\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\n  select exists (\n    select 1 from public.profiles\n    where id = auth.uid() and role in ('manager','super_admin') and is_active = true\n  );\n$function$\n",
+      "identity": "",
+      "name": "is_head_vm",
+      "owner": "postgres",
+      "result": "boolean",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.is_store_manager()\n RETURNS boolean\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\n  select exists (\n    select 1 from public.profiles\n    where id = auth.uid() and role = 'store_manager' and is_active = true\n  );\n$function$\n",
+      "identity": "",
+      "name": "is_store_manager",
+      "owner": "postgres",
+      "result": "boolean",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.is_vm()\n RETURNS boolean\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\n  select exists (\n    select 1 from public.profiles\n    where id = auth.uid() and role = 'vm' and is_active = true\n  );\n$function$\n",
+      "identity": "",
+      "name": "is_vm",
+      "owner": "postgres",
+      "result": "boolean",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.can_manage_branch(p_branch_id uuid)\n RETURNS boolean\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\n  select\n    public.is_head_vm()\n    or (\n      public.is_area_manager()\n      and p_branch_id in (select branch_id from public.manager_branches where manager_id = auth.uid())\n    )\n    or (\n      public.is_store_manager()\n      and p_branch_id = (select branch_id from public.profiles where id = auth.uid())\n    );\n$function$\n",
+      "identity": "p_branch_id uuid",
+      "name": "can_manage_branch",
+      "owner": "postgres",
+      "result": "boolean",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.complete_profile_from_invite(p_code text, p_branch_id uuid DEFAULT NULL::uuid, p_branch_ids uuid[] DEFAULT NULL::uuid[], p_employee_id text DEFAULT NULL::text)\n RETURNS profiles\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\ndeclare\n  v_invite public.invites%rowtype;\n  v_company public.companies%rowtype;\n  v_profile public.profiles%rowtype;\n  v_code text := upper(trim(coalesce(p_code, '')));\n  v_company_id uuid;\n  v_role text;\n  v_single_use_invite boolean := false;\nbegin\n  if auth.uid() is null then\n    raise exception 'Authentication required';\n  end if;\n\n  select * into v_invite\n  from public.invites\n  where upper(code) = v_code\n    and used_by is null\n    and used_at is null\n    and (expires_at is null or expires_at > now())\n  for update;\n\n  if found then\n    v_company_id := v_invite.company_id;\n    v_role := v_invite.role;\n    v_single_use_invite := true;\n  else\n    select * into v_company\n    from public.companies\n    where upper(invite_code) = v_code\n       or upper(vmc_invite_code) = v_code\n       or upper(controller_invite_code) = v_code\n       or upper(manager_invite_code) = v_code\n    limit 1;\n    if not found then\n      raise exception 'Invalid, expired, or already used invite';\n    end if;\n    v_company_id := v_company.id;\n    v_role := case\n      when upper(v_company.invite_code) = v_code then 'vm'\n      when upper(v_company.vmc_invite_code) = v_code then 'manager'\n      when upper(v_company.controller_invite_code) = v_code then 'store_manager'\n      when upper(v_company.manager_invite_code) = v_code then 'area_manager'\n    end;\n  end if;\n\n  if v_role is null then\n    raise exception 'Invalid, expired, or already used invite';\n  end if;\n\n  if v_role not in ('manager','area_manager','store_manager','vm') then\n    raise exception 'Unsupported invite role';\n  end if;\n\n  if v_role in ('store_manager','vm') then\n    if p_branch_id is null then\n      raise exception 'Branch is required for this role';\n    end if;\n    if not exists (\n      select 1 from public.branches\n      where id = p_branch_id and company_id = v_company_id and is_active = true\n    ) then\n      raise exception 'Branch is not valid for this invite';\n    end if;\n  end if;\n\n  if v_role = 'area_manager' then\n    if coalesce(array_length(p_branch_ids, 1), 0) = 0 then\n      raise exception 'Managed branches are required for area managers';\n    end if;\n    if exists (\n      select 1\n      from unnest(p_branch_ids) as b(branch_id)\n      where not exists (\n        select 1 from public.branches br\n        where br.id = b.branch_id and br.company_id = v_company_id and br.is_active = true\n      )\n    ) then\n      raise exception 'One or more managed branches are invalid';\n    end if;\n  end if;\n\n  update public.profiles\n  set company_id = v_company_id,\n      role = v_role,\n      branch_id = case when v_role in ('area_manager','manager') then null else p_branch_id end,\n      employee_id = nullif(trim(coalesce(p_employee_id, '')), ''),\n      is_active = true,\n      updated_at = now()\n  where id = auth.uid()\n  returning * into v_profile;\n\n  if not found then\n    raise exception 'Profile not found';\n  end if;\n\n  if v_role = 'area_manager' then\n    delete from public.manager_branches where manager_id = auth.uid();\n    insert into public.manager_branches (manager_id, branch_id)\n    select auth.uid(), distinct_branch_id\n    from (select distinct unnest(p_branch_ids) as distinct_branch_id) x;\n  else\n    delete from public.manager_branches where manager_id = auth.uid();\n  end if;\n\n  if v_single_use_invite then\n    update public.invites\n    set used_by = auth.uid(), used_at = now()\n    where id = v_invite.id;\n  end if;\n\n  return v_profile;\nend;\n$function$\n",
+      "identity": "p_code text, p_branch_id uuid, p_branch_ids uuid[], p_employee_id text",
+      "name": "complete_profile_from_invite",
+      "owner": "postgres",
+      "result": "profiles",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.guard_profile_sensitive_update()\n RETURNS trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\nbegin\n  if auth.uid() = old.id and not public.is_head_vm() then\n    if new.role is distinct from old.role\n      or new.company_id is distinct from old.company_id\n      or new.branch_id is distinct from old.branch_id\n      or new.is_active is distinct from old.is_active\n      or new.created_at is distinct from old.created_at then\n      raise exception 'Users cannot change administrative profile fields';\n    end if;\n  end if;\n  return new;\nend;\n$function$\n",
+      "identity": "",
+      "name": "guard_profile_sensitive_update",
+      "owner": "postgres",
+      "result": "trigger",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.mark_task_done(p_task_id uuid, p_done boolean)\n RETURNS tasks\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\ndeclare\n  v_task public.tasks%rowtype;\nbegin\n  if auth.uid() is null then\n    raise exception 'Authentication required';\n  end if;\n\n  select * into v_task\n  from public.tasks\n  where id = p_task_id\n    and company_id = public.my_company_id()\n    and (\n      public.is_head_vm()\n      or public.can_manage_branch(branch_id)\n      or assigned_to = 'all'\n      or assigned_to = auth.uid()::text\n    )\n  for update;\n\n  if not found then\n    raise exception 'Task not found or not permitted';\n  end if;\n\n  update public.tasks\n  set is_done = coalesce(p_done, false), updated_at = now()\n  where id = p_task_id\n  returning * into v_task;\n\n  return v_task;\nend;\n$function$\n",
+      "identity": "p_task_id uuid, p_done boolean",
+      "name": "mark_task_done",
+      "owner": "postgres",
+      "result": "tasks",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.review_submission_secure(p_submission_id uuid, p_status text, p_score integer DEFAULT NULL::integer, p_note text DEFAULT NULL::text)\n RETURNS submissions\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\ndeclare\n  v_submission public.submissions%rowtype;\nbegin\n  if auth.uid() is null then\n    raise exception 'Authentication required';\n  end if;\n\n  if p_status not in ('approved','revision','pending') then\n    raise exception 'Invalid submission status';\n  end if;\n  if p_score is not null and (p_score < 0 or p_score > 100) then\n    raise exception 'Score must be between 0 and 100';\n  end if;\n\n  select * into v_submission\n  from public.submissions\n  where id = p_submission_id\n    and company_id = public.my_company_id()\n    and (\n      public.is_head_vm()\n      or public.can_manage_branch(branch_id)\n    )\n  for update;\n\n  if not found then\n    raise exception 'Submission not found or not permitted';\n  end if;\n\n  update public.submissions\n  set status = p_status,\n      score = p_score,\n      note = nullif(trim(coalesce(p_note, '')), ''),\n      reviewed_by = auth.uid(),\n      reviewed_at = now(),\n      updated_at = now()\n  where id = p_submission_id\n  returning * into v_submission;\n\n  return v_submission;\nend;\n$function$\n",
+      "identity": "p_submission_id uuid, p_status text, p_score integer, p_note text",
+      "name": "review_submission_secure",
+      "owner": "postgres",
+      "result": "submissions",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.guard_attendance_self_update()\n RETURNS trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\nbegin\n  if auth.uid() = old.user_id and not (public.is_head_vm() or public.is_area_manager() or public.is_store_manager()) then\n    if new.training_id is distinct from old.training_id\n      or new.user_id is distinct from old.user_id\n      or new.score is distinct from old.score\n      or new.note is distinct from old.note then\n      raise exception 'Attendees can only update their own attendance status';\n    end if;\n  end if;\n  return new;\nend;\n$function$\n",
+      "identity": "",
+      "name": "guard_attendance_self_update",
+      "owner": "postgres",
+      "result": "trigger",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.update_own_attendance_status(p_attendee_id uuid, p_status text)\n RETURNS training_attendees\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\ndeclare\n  v_row public.training_attendees%rowtype;\nbegin\n  if p_status not in ('pending','present','absent') then\n    raise exception 'Invalid attendance status';\n  end if;\n\n  update public.training_attendees\n  set status = p_status, updated_at = now()\n  where id = p_attendee_id\n    and user_id = auth.uid()\n  returning * into v_row;\n\n  if not found then\n    raise exception 'Attendance row not found or not permitted';\n  end if;\n\n  return v_row;\nend;\n$function$\n",
+      "identity": "p_attendee_id uuid, p_status text",
+      "name": "update_own_attendance_status",
+      "owner": "postgres",
+      "result": "training_attendees",
+      "schema": "public"
+    },
+    {
+      "acl": "{=X/postgres,postgres=X/postgres,anon=X/postgres,authenticated=X/postgres,service_role=X/postgres}",
+      "config": [
+        "search_path=public"
+      ],
+      "definer": true,
+      "definition": "CREATE OR REPLACE FUNCTION public.lookup_scoped_invite(p_code text)\n RETURNS TABLE(id uuid, company_id uuid, role text, branch_ids uuid[], region text, company_name text, company_logo_url text, company_accent_color text)\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\n  select i.id, i.company_id, i.role, i.branch_ids, i.region,\n    c.name, c.logo_url, c.accent_color\n  from public.invites i\n  join public.companies c on c.id = i.company_id\n  where upper(i.code) = upper(trim(coalesce(p_code, '')))\n    and i.used_by is null\n    and i.used_at is null\n    and (i.expires_at is null or i.expires_at > now())\n  limit 1;\n$function$\n",
+      "identity": "p_code text",
+      "name": "lookup_scoped_invite",
+      "owner": "postgres",
+      "result": "TABLE(id uuid, company_id uuid, role text, branch_ids uuid[], region text, company_name text, company_logo_url text, company_accent_color text)",
+      "schema": "public"
+    }
+  ],
+  "policies": [
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_read_settings",
+      "qual": "(company_id = get_my_company())",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "company_settings",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "manager_manage_settings",
+      "qual": "((company_id = get_my_company()) AND (get_my_role() = ANY (ARRAY['manager'::text, 'super_admin'::text])))",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "company_settings",
+      "with_check": null
+    },
+    {
+      "cmd": "UPDATE",
+      "permissive": "PERMISSIVE",
+      "policyname": "manager_update_own_settings",
+      "qual": "((company_id = my_company_id()) AND is_manager())",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "company_settings",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "super_admin_all_settings",
+      "qual": "(get_my_role() = 'super_admin'::text)",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "company_settings",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "user_read_own_settings",
+      "qual": "(company_id = my_company_id())",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "company_settings",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "permissive": "PERMISSIVE",
+      "policyname": "insert_demo_requests",
+      "qual": null,
+      "roles": "{anon,authenticated}",
+      "schemaname": "public",
+      "tablename": "demo_requests",
+      "with_check": "true"
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "read_demo_requests",
+      "qual": "true",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "demo_requests",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_read_branches",
+      "qual": "(company_id = get_my_company())",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "branches",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "manager_manage_branches",
+      "qual": "((company_id = get_my_company()) AND (get_my_role() = ANY (ARRAY['manager'::text, 'super_admin'::text])))",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "branches",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "super_admin_all_branches",
+      "qual": "(get_my_role() = 'super_admin'::text)",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "branches",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_read_profiles",
+      "qual": "(company_id = get_my_company())",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "profiles",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "super_admin_all_profiles",
+      "qual": "(get_my_role() = 'super_admin'::text)",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "profiles",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "user_read_own_profile",
+      "qual": "(id = auth.uid())",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "profiles",
+      "with_check": null
+    },
+    {
+      "cmd": "UPDATE",
+      "permissive": "PERMISSIVE",
+      "policyname": "user_update_own_safe_profile_fields",
+      "qual": "(id = auth.uid())",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "profiles",
+      "with_check": "(id = auth.uid())"
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_read_subcategories",
+      "qual": "(company_id = my_company_id())",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "subcategories",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "manager_manage_subcategories",
+      "qual": "((company_id = my_company_id()) AND is_manager())",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "subcategories",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "super_admin_all_subcategories",
+      "qual": "is_super_admin()",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "subcategories",
+      "with_check": null
+    },
+    {
+      "cmd": "UPDATE",
+      "permissive": "PERMISSIVE",
+      "policyname": "controller_review_own_branch_submissions",
+      "qual": "((company_id = my_company_id()) AND is_controller() AND (branch_id = ( SELECT profiles.branch_id\n   FROM profiles\n  WHERE (profiles.id = auth.uid()))))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "submissions",
+      "with_check": null
+    },
+    {
+      "cmd": "UPDATE",
+      "permissive": "PERMISSIVE",
+      "policyname": "manager_review_submissions",
+      "qual": "((company_id = get_my_company()) AND (get_my_role() = ANY (ARRAY['manager'::text, 'super_admin'::text])))",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "submissions",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "role_scoped_read_submissions",
+      "qual": "((company_id = my_company_id()) AND (is_head_vm() OR can_manage_branch(branch_id) OR (submitted_by = auth.uid())))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "submissions",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "super_admin_all_submissions",
+      "qual": "(get_my_role() = 'super_admin'::text)",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "submissions",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "permissive": "PERMISSIVE",
+      "policyname": "vm_insert_submission",
+      "qual": null,
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "submissions",
+      "with_check": "((company_id = get_my_company()) AND (submitted_by = auth.uid()))"
+    },
+    {
+      "cmd": "UPDATE",
+      "permissive": "PERMISSIVE",
+      "policyname": "self_claim_invite",
+      "qual": "(used_by IS NULL)",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "invites",
+      "with_check": "(used_by = auth.uid())"
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "super_admin_all_invites",
+      "qual": "is_super_admin()",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "invites",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "controller_manage_own_branch_tasks",
+      "qual": "((company_id = my_company_id()) AND is_controller() AND (branch_id = ( SELECT profiles.branch_id\n   FROM profiles\n  WHERE (profiles.id = auth.uid()))))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "tasks",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "manager_manage_tasks",
+      "qual": "((company_id = get_my_company()) AND (get_my_role() = ANY (ARRAY['manager'::text, 'super_admin'::text])))",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "tasks",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "role_scoped_read_tasks",
+      "qual": "((company_id = my_company_id()) AND (is_head_vm() OR can_manage_branch(branch_id) OR (assigned_to = 'all'::text) OR (assigned_to = (auth.uid())::text)))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "tasks",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "super_admin_all_tasks",
+      "qual": "(get_my_role() = 'super_admin'::text)",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "tasks",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_read_photos",
+      "qual": "(EXISTS ( SELECT 1\n   FROM submissions s\n  WHERE ((s.id = submission_photos.submission_id) AND (s.company_id = my_company_id()))))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "submission_photos",
+      "with_check": null
+    },
+    {
+      "cmd": "UPDATE",
+      "permissive": "PERMISSIVE",
+      "policyname": "reviewer_flag_submission_photos",
+      "qual": "((EXISTS ( SELECT 1\n   FROM submissions s\n  WHERE ((s.id = submission_photos.submission_id) AND (s.company_id = my_company_id())))) AND (my_role() = ANY (ARRAY['manager'::text, 'store_manager'::text, 'super_admin'::text])))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "submission_photos",
+      "with_check": "((EXISTS ( SELECT 1\n   FROM submissions s\n  WHERE ((s.id = submission_photos.submission_id) AND (s.company_id = my_company_id())))) AND (my_role() = ANY (ARRAY['manager'::text, 'store_manager'::text, 'super_admin'::text])))"
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "super_admin_all_photos",
+      "qual": "is_super_admin()",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "submission_photos",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "permissive": "PERMISSIVE",
+      "policyname": "vm_insert_photos",
+      "qual": null,
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "submission_photos",
+      "with_check": "(EXISTS ( SELECT 1\n   FROM submissions s\n  WHERE ((s.id = submission_photos.submission_id) AND (s.submitted_by = auth.uid()) AND (s.company_id = my_company_id()))))"
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "area_manager_read_own_branches",
+      "qual": "(manager_id = auth.uid())",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "manager_branches",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "head_vm_manage_manager_branches",
+      "qual": "(is_manager() AND (EXISTS ( SELECT 1\n   FROM profiles p\n  WHERE ((p.id = manager_branches.manager_id) AND (p.company_id = my_company_id())))))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "manager_branches",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "permissive": "PERMISSIVE",
+      "policyname": "self_insert_manager_branches",
+      "qual": null,
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "manager_branches",
+      "with_check": "(manager_id = auth.uid())"
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "super_admin_all_manager_branches",
+      "qual": "is_super_admin()",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "manager_branches",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "permissive": "PERMISSIVE",
+      "policyname": "allowed_roles_insert_task_comments",
+      "qual": null,
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "task_comments",
+      "with_check": "((author_id = auth.uid()) AND (EXISTS ( SELECT 1\n   FROM tasks t\n  WHERE ((t.id = task_comments.task_id) AND (t.company_id = my_company_id()) AND ((my_role() = ANY (ARRAY['manager'::text, 'area_manager'::text, 'store_manager'::text, 'super_admin'::text])) OR (t.assigned_to = 'all'::text) OR (t.assigned_to = (auth.uid())::text))))))"
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_read_task_comments",
+      "qual": "(EXISTS ( SELECT 1\n   FROM tasks t\n  WHERE ((t.id = task_comments.task_id) AND (t.company_id = my_company_id()))))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "task_comments",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "super_admin_all_task_comments",
+      "qual": "is_super_admin()",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "task_comments",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_read_campaign_acks",
+      "qual": "(EXISTS ( SELECT 1\n   FROM campaigns c\n  WHERE ((c.id = campaign_acknowledgements.campaign_id) AND (c.company_id = my_company_id()))))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "campaign_acknowledgements",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "permissive": "PERMISSIVE",
+      "policyname": "head_vm_insert_campaign_acks",
+      "qual": null,
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "campaign_acknowledgements",
+      "with_check": "((acknowledged_by = auth.uid()) AND is_manager() AND (EXISTS ( SELECT 1\n   FROM campaigns c\n  WHERE ((c.id = campaign_acknowledgements.campaign_id) AND (c.company_id = my_company_id())))))"
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "super_admin_all_campaign_acks",
+      "qual": "is_super_admin()",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "campaign_acknowledgements",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "area_manager_manage_guidelines",
+      "qual": "((company_id = my_company_id()) AND is_area_manager())",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "guidelines",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_read_guidelines",
+      "qual": "(company_id = get_my_company())",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "guidelines",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "controller_manage_guidelines",
+      "qual": "((company_id = my_company_id()) AND is_controller())",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "guidelines",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "manager_manage_guidelines",
+      "qual": "((company_id = get_my_company()) AND (get_my_role() = ANY (ARRAY['manager'::text, 'super_admin'::text])))",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "guidelines",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "super_admin_all_guidelines",
+      "qual": "(get_my_role() = 'super_admin'::text)",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "guidelines",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_insert_chat",
+      "qual": null,
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "chat_messages",
+      "with_check": "((company_id = get_my_company()) AND (sender_id = auth.uid()))"
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_read_team_chat",
+      "qual": "((company_id = get_my_company()) AND (room = 'team'::text))",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "chat_messages",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "managers_only_chat",
+      "qual": "((company_id = get_my_company()) AND (room = 'managers'::text) AND (get_my_role() = ANY (ARRAY['manager'::text, 'super_admin'::text])))",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "chat_messages",
+      "with_check": null
+    },
+    {
+      "cmd": "DELETE",
+      "permissive": "PERMISSIVE",
+      "policyname": "self_delete_chat_messages",
+      "qual": "(sender_id = auth.uid())",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "chat_messages",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "super_admin_all_chat",
+      "qual": "(get_my_role() = 'super_admin'::text)",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "chat_messages",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "permissive": "PERMISSIVE",
+      "policyname": "allowed_roles_insert_campaign_comments",
+      "qual": null,
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "campaign_comments",
+      "with_check": "((author_id = auth.uid()) AND (my_role() = ANY (ARRAY['manager'::text, 'area_manager'::text, 'store_manager'::text, 'super_admin'::text])) AND (EXISTS ( SELECT 1\n   FROM campaigns c\n  WHERE ((c.id = campaign_comments.campaign_id) AND (c.company_id = my_company_id())))))"
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_read_campaign_comments",
+      "qual": "(EXISTS ( SELECT 1\n   FROM campaigns c\n  WHERE ((c.id = campaign_comments.campaign_id) AND (c.company_id = my_company_id()))))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "campaign_comments",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "super_admin_all_campaign_comments",
+      "qual": "is_super_admin()",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "campaign_comments",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_insert_log",
+      "qual": null,
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "activity_log",
+      "with_check": "((company_id = get_my_company()) AND (user_id = auth.uid()))"
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "manager_read_log",
+      "qual": "((company_id = get_my_company()) AND (get_my_role() = ANY (ARRAY['manager'::text, 'super_admin'::text])))",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "activity_log",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "super_admin_all_log",
+      "qual": "(get_my_role() = 'super_admin'::text)",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "activity_log",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_read_categories",
+      "qual": "(company_id = my_company_id())",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "categories",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "manager_manage_categories",
+      "qual": "((company_id = my_company_id()) AND is_manager())",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "categories",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "super_admin_all_categories",
+      "qual": "is_super_admin()",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "categories",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_all_campaigns",
+      "qual": "(company_id = get_my_company())",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "campaigns",
+      "with_check": null
+    },
+    {
+      "cmd": "UPDATE",
+      "permissive": "PERMISSIVE",
+      "policyname": "controller_upload_campaign_file",
+      "qual": "((company_id = my_company_id()) AND is_controller())",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "campaigns",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_all_demo_holds",
+      "qual": "(company_id = get_my_company())",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "demo_holds",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "permissive": "PERMISSIVE",
+      "policyname": "vm_lead_insert_fw_photos",
+      "qual": null,
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "floor_walk_photos",
+      "with_check": "(EXISTS ( SELECT 1\n   FROM floor_walks fw\n  WHERE ((fw.id = floor_walk_photos.floor_walk_id) AND (fw.company_id = my_company_id()) AND (is_head_vm() OR can_manage_branch(fw.branch_id)))))"
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "vm_lead_read_fw_photos",
+      "qual": "(EXISTS ( SELECT 1\n   FROM floor_walks fw\n  WHERE ((fw.id = floor_walk_photos.floor_walk_id) AND (fw.company_id = my_company_id()) AND (is_head_vm() OR can_manage_branch(fw.branch_id)))))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "floor_walk_photos",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "vm_lead_manage_floor_walks",
+      "qual": "((company_id = my_company_id()) AND (is_head_vm() OR is_area_manager()) AND (is_head_vm() OR can_manage_branch(branch_id)))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "floor_walks",
+      "with_check": "((company_id = my_company_id()) AND (added_by = auth.uid()) AND (is_head_vm() OR can_manage_branch(branch_id)))"
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "vm_lead_read_floor_walks",
+      "qual": "((company_id = my_company_id()) AND (is_head_vm() OR can_manage_branch(branch_id)))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "floor_walks",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "permissive": "PERMISSIVE",
+      "policyname": "allowed_roles_insert_floor_walk_comments",
+      "qual": null,
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "floor_walk_comments",
+      "with_check": "((author_id = auth.uid()) AND (my_role() = ANY (ARRAY['manager'::text, 'area_manager'::text, 'store_manager'::text, 'super_admin'::text])) AND (EXISTS ( SELECT 1\n   FROM floor_walks fw\n  WHERE ((fw.id = floor_walk_comments.floor_walk_id) AND (fw.company_id = my_company_id())))))"
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_read_floor_walk_comments",
+      "qual": "(EXISTS ( SELECT 1\n   FROM floor_walks fw\n  WHERE ((fw.id = floor_walk_comments.floor_walk_id) AND (fw.company_id = my_company_id()))))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "floor_walk_comments",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "super_admin_all_floor_walk_comments",
+      "qual": "is_super_admin()",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "floor_walk_comments",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_read_best_branch",
+      "qual": "(company_id = my_company_id())",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "best_branch_of_month",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "head_vm_manage_best_branch",
+      "qual": "((company_id = my_company_id()) AND is_manager())",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "best_branch_of_month",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "super_admin_all_best_branch",
+      "qual": "is_super_admin()",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "best_branch_of_month",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_all_weekly_plans",
+      "qual": "(company_id = get_my_company())",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "weekly_plans",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_read_weekly_plans",
+      "qual": "((company_id = my_company_id()) AND ((NOT is_area_manager()) OR (branch_id IN ( SELECT my_managed_branch_ids() AS my_managed_branch_ids))))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "weekly_plans",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "controller_manage_weekly_plans",
+      "qual": "((company_id = my_company_id()) AND (is_manager() OR (is_controller() AND (branch_id = ( SELECT profiles.branch_id\n   FROM profiles\n  WHERE (profiles.id = auth.uid()))))))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "weekly_plans",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "vm_lead_manage_visits",
+      "qual": "((company_id = my_company_id()) AND (is_head_vm() OR is_area_manager()) AND (is_head_vm() OR can_manage_branch(branch_id)))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "store_visits",
+      "with_check": "((company_id = my_company_id()) AND (visitor_id = auth.uid()) AND (is_head_vm() OR can_manage_branch(branch_id)))"
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "vm_lead_read_visits",
+      "qual": "((company_id = my_company_id()) AND (is_head_vm() OR can_manage_branch(branch_id)))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "store_visits",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_all_regions",
+      "qual": "(company_id = get_my_company())",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "regions",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_all_task_branches",
+      "qual": "(EXISTS ( SELECT 1\n   FROM tasks t\n  WHERE ((t.id = task_branches.task_id) AND (t.company_id = get_my_company()))))",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "task_branches",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_all_promotions",
+      "qual": "(company_id = get_my_company())",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "promotions",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_all_promotion_branches",
+      "qual": "(EXISTS ( SELECT 1\n   FROM promotions p\n  WHERE ((p.id = promotion_branches.promotion_id) AND (p.company_id = get_my_company()))))",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "promotion_branches",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "vm_lead_manage_findings",
+      "qual": "(EXISTS ( SELECT 1\n   FROM store_visits v\n  WHERE ((v.id = visit_findings.visit_id) AND (v.company_id = my_company_id()) AND (is_head_vm() OR is_area_manager()) AND (is_head_vm() OR can_manage_branch(v.branch_id)))))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "visit_findings",
+      "with_check": "(EXISTS ( SELECT 1\n   FROM store_visits v\n  WHERE ((v.id = visit_findings.visit_id) AND (v.company_id = my_company_id()) AND (is_head_vm() OR can_manage_branch(v.branch_id)))))"
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "vm_lead_read_findings",
+      "qual": "(EXISTS ( SELECT 1\n   FROM store_visits v\n  WHERE ((v.id = visit_findings.visit_id) AND (v.company_id = my_company_id()) AND (is_head_vm() OR can_manage_branch(v.branch_id)))))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "visit_findings",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_all_guideline_acks",
+      "qual": "(EXISTS ( SELECT 1\n   FROM guidelines g\n  WHERE ((g.id = guideline_acks.guideline_id) AND (g.company_id = get_my_company()))))",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "guideline_acks",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "permissive": "PERMISSIVE",
+      "policyname": "user_insert_notifications",
+      "qual": null,
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "notifications",
+      "with_check": "true"
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "user_read_own_notifications",
+      "qual": "(user_id = auth.uid())",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "notifications",
+      "with_check": null
+    },
+    {
+      "cmd": "UPDATE",
+      "permissive": "PERMISSIVE",
+      "policyname": "user_update_own_notifications",
+      "qual": "(user_id = auth.uid())",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "notifications",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_all_weekly_plan_items",
+      "qual": "(EXISTS ( SELECT 1\n   FROM weekly_plans w\n  WHERE ((w.id = weekly_plan_items.plan_id) AND (w.company_id = get_my_company()))))",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "weekly_plan_items",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_read_weekly_plan_items",
+      "qual": "(EXISTS ( SELECT 1\n   FROM weekly_plans p\n  WHERE ((p.id = weekly_plan_items.plan_id) AND (p.company_id = my_company_id()) AND ((NOT is_area_manager()) OR (p.branch_id IN ( SELECT my_managed_branch_ids() AS my_managed_branch_ids))))))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "weekly_plan_items",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "controller_manage_weekly_plan_items",
+      "qual": "(EXISTS ( SELECT 1\n   FROM weekly_plans p\n  WHERE ((p.id = weekly_plan_items.plan_id) AND (p.company_id = my_company_id()) AND (is_manager() OR (is_controller() AND (p.branch_id = ( SELECT profiles.branch_id\n           FROM profiles\n          WHERE (profiles.id = auth.uid()))))))))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "weekly_plan_items",
+      "with_check": null
+    },
+    {
+      "cmd": "UPDATE",
+      "permissive": "PERMISSIVE",
+      "policyname": "vm_update_own_weekly_plan_item_status",
+      "qual": "((assigned_staff_id = auth.uid()) AND (EXISTS ( SELECT 1\n   FROM weekly_plans p\n  WHERE ((p.id = weekly_plan_items.plan_id) AND (p.company_id = my_company_id())))))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "weekly_plan_items",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_all_campaign_branches",
+      "qual": "(EXISTS ( SELECT 1\n   FROM campaigns c\n  WHERE ((c.id = campaign_branches.campaign_id) AND (c.company_id = get_my_company()))))",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "campaign_branches",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_read_campaign_branches",
+      "qual": "((EXISTS ( SELECT 1\n   FROM campaigns c\n  WHERE ((c.id = campaign_branches.campaign_id) AND (c.company_id = my_company_id())))) AND ((NOT is_area_manager()) OR (branch_id IN ( SELECT my_managed_branch_ids() AS my_managed_branch_ids))))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "campaign_branches",
+      "with_check": null
+    },
+    {
+      "cmd": "UPDATE",
+      "permissive": "PERMISSIVE",
+      "policyname": "controller_upload_own_branch_campaign_file",
+      "qual": "((EXISTS ( SELECT 1\n   FROM campaigns c\n  WHERE ((c.id = campaign_branches.campaign_id) AND (c.company_id = my_company_id())))) AND (my_role() = 'store_manager'::text) AND (branch_id = ( SELECT profiles.branch_id\n   FROM profiles\n  WHERE (profiles.id = auth.uid()))))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "campaign_branches",
+      "with_check": "((EXISTS ( SELECT 1\n   FROM campaigns c\n  WHERE ((c.id = campaign_branches.campaign_id) AND (c.company_id = my_company_id())))) AND (my_role() = 'store_manager'::text) AND (branch_id = ( SELECT profiles.branch_id\n   FROM profiles\n  WHERE (profiles.id = auth.uid()))))"
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "super_admin_all_companies",
+      "qual": "is_super_admin()",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "companies",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "user_read_own_company",
+      "qual": "(id = my_company_id())",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "companies",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "permissive": "PERMISSIVE",
+      "policyname": "allowed_roles_insert_visit_comments",
+      "qual": null,
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "visit_comments",
+      "with_check": "((author_id = auth.uid()) AND (my_role() = ANY (ARRAY['manager'::text, 'area_manager'::text, 'store_manager'::text, 'super_admin'::text])) AND (EXISTS ( SELECT 1\n   FROM store_visits sv\n  WHERE ((sv.id = visit_comments.visit_id) AND (sv.company_id = my_company_id())))))"
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_read_visit_comments",
+      "qual": "(EXISTS ( SELECT 1\n   FROM store_visits sv\n  WHERE ((sv.id = visit_comments.visit_id) AND (sv.company_id = my_company_id()))))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "visit_comments",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "super_admin_all_visit_comments",
+      "qual": "is_super_admin()",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "visit_comments",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "user_manage_own_push_sub",
+      "qual": "(user_id = auth.uid())",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "push_subscriptions",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "area_manager_manage_attendees",
+      "qual": "((EXISTS ( SELECT 1\n   FROM trainings t\n  WHERE ((t.id = training_attendees.training_id) AND (t.company_id = my_company_id())))) AND (my_role() = 'area_manager'::text))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "training_attendees",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_training_attendees",
+      "qual": "(training_id IN ( SELECT trainings.id\n   FROM trainings\n  WHERE (trainings.company_id = ( SELECT profiles.company_id\n           FROM profiles\n          WHERE (profiles.id = auth.uid())))))",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "training_attendees",
+      "with_check": null
+    },
+    {
+      "cmd": "UPDATE",
+      "permissive": "PERMISSIVE",
+      "policyname": "self_update_own_attendance_status",
+      "qual": "(user_id = auth.uid())",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "training_attendees",
+      "with_check": "(user_id = auth.uid())"
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "area_manager_manage_trainings",
+      "qual": "((company_id = my_company_id()) AND (my_role() = 'area_manager'::text))",
+      "roles": "{public}",
+      "schemaname": "public",
+      "tablename": "trainings",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "permissive": "PERMISSIVE",
+      "policyname": "company_trainings",
+      "qual": "(company_id = ( SELECT profiles.company_id\n   FROM profiles\n  WHERE (profiles.id = auth.uid())))",
+      "roles": "{authenticated}",
+      "schemaname": "public",
+      "tablename": "trainings",
+      "with_check": null
+    }
+  ],
+  "triggers": [
+    {
+      "definition": "CREATE TRIGGER trg_companies_updated BEFORE UPDATE ON public.companies FOR EACH ROW EXECUTE FUNCTION set_updated_at()",
+      "enabled": "O",
+      "function": "set_updated_at",
+      "name": "trg_companies_updated",
+      "schema": "public",
+      "table": "companies"
+    },
+    {
+      "definition": "CREATE TRIGGER trg_settings_updated BEFORE UPDATE ON public.company_settings FOR EACH ROW EXECUTE FUNCTION set_updated_at()",
+      "enabled": "O",
+      "function": "set_updated_at",
+      "name": "trg_settings_updated",
+      "schema": "public",
+      "table": "company_settings"
+    },
+    {
+      "definition": "CREATE TRIGGER trg_profiles_updated BEFORE UPDATE ON public.profiles FOR EACH ROW EXECUTE FUNCTION set_updated_at()",
+      "enabled": "O",
+      "function": "set_updated_at",
+      "name": "trg_profiles_updated",
+      "schema": "public",
+      "table": "profiles"
+    },
+    {
+      "definition": "CREATE TRIGGER trg_tasks_updated BEFORE UPDATE ON public.tasks FOR EACH ROW EXECUTE FUNCTION set_updated_at()",
+      "enabled": "O",
+      "function": "set_updated_at",
+      "name": "trg_tasks_updated",
+      "schema": "public",
+      "table": "tasks"
+    },
+    {
+      "definition": "CREATE TRIGGER trg_submissions_updated BEFORE UPDATE ON public.submissions FOR EACH ROW EXECUTE FUNCTION set_updated_at()",
+      "enabled": "O",
+      "function": "set_updated_at",
+      "name": "trg_submissions_updated",
+      "schema": "public",
+      "table": "submissions"
+    },
+    {
+      "definition": "CREATE TRIGGER guard_profile_sensitive_update BEFORE UPDATE ON public.profiles FOR EACH ROW EXECUTE FUNCTION guard_profile_sensitive_update()",
+      "enabled": "O",
+      "function": "guard_profile_sensitive_update",
+      "name": "guard_profile_sensitive_update",
+      "schema": "public",
+      "table": "profiles"
+    },
+    {
+      "definition": "CREATE TRIGGER guard_attendance_self_update BEFORE UPDATE ON public.training_attendees FOR EACH ROW EXECUTE FUNCTION guard_attendance_self_update()",
+      "enabled": "O",
+      "function": "guard_attendance_self_update",
+      "name": "guard_attendance_self_update",
+      "schema": "public",
+      "table": "training_attendees"
+    }
+  ]
+}

@@ -238,10 +238,7 @@ export async function getAllManagerBranchAssignments(company_id) {
 }
 
 export async function setManagerBranches(manager_id, branchIds) {
-  await supabase.from("manager_branches").delete().eq("manager_id", manager_id);
-  if (!branchIds?.length) return;
-  const { error } = await supabase.from("manager_branches")
-    .insert(branchIds.map(branch_id => ({ manager_id, branch_id })));
+  const { error } = await supabase.rpc("admin_set_manager_branches", { p_manager_id: manager_id, p_branch_ids: branchIds ?? [] });
   if (error) throw error;
 }
 
@@ -257,13 +254,13 @@ export async function completeProfileFromInvite(code, { branchId = null, branchI
 }
 
 // ── REGION-SCOPED INVITES (area_manager only, super_admin only) ──
-// VM and VM Controller now use the flat company-wide codes instead
-// (see lookupCompanyByCode) — the registrant picks their own branch.
+// Account enrollment uses single-use, expiring invitations for every role.
 function genInviteCode() {
-  return Array.from({ length: 8 }, () => "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"[Math.floor(Math.random() * 32)]).join("");
+  return Array.from(crypto.getRandomValues(new Uint8Array(16)), n => n.toString(16).padStart(2, "0")).join("").toUpperCase();
 }
 
-export async function createInvite(company_id, role, { region = null, branchIds = null, expiresAt = null } = {}, created_by) {
+export async function createInvite(company_id, role, { region = null, branchIds = null, expiresAt = new Date(Date.now() + 7 * 86400000).toISOString() } = {}, created_by) {
+  if (!expiresAt || !Number.isFinite(Date.parse(expiresAt)) || Date.parse(expiresAt) <= Date.now()) throw new Error("Invite expiration must be in the future.");
   const code = genInviteCode();
   const { data, error } = await supabase
     .from("invites")
@@ -302,6 +299,18 @@ export async function lookupScopedInvite(code) {
   const { data, error } = await supabase.rpc("lookup_scoped_invite", { p_code: code.trim().toUpperCase() });
   if (error) throw error;
   return data?.[0] ?? null;
+}
+
+export async function lookupEnrollmentBranches(code) {
+  const { data, error } = await supabase.rpc("lookup_enrollment_branches", { p_code: code.trim().toUpperCase() });
+  if (error) throw error;
+  return data ?? [];
+}
+
+export async function lookupEnrollmentRegions(code) {
+  const { data, error } = await supabase.rpc("lookup_enrollment_regions", { p_code: code.trim().toUpperCase() });
+  if (error) throw error;
+  return (data ?? []).map(r => r.region);
 }
 
 export async function lookupCompanyByCode(code) {

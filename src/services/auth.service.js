@@ -23,7 +23,7 @@ export async function loadSession() {
 
   const { data: profile, error: pErr } = await client
     .from("profiles")
-    .select("*, company:companies(*), branch:branches(*)")
+    .select("*, company:companies(id,name,slug,logo_url,accent_color,primary_color,is_active,created_at,updated_at), branch:branches(*)")
     .eq("id", user.id)
     .single();
 

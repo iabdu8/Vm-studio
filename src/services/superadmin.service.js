@@ -1,18 +1,16 @@
 import { supabase } from "../lib/supabase.js";
+const COMPANY_FIELDS = "id,name,slug,logo_url,accent_color,primary_color,is_active,created_at,updated_at";
 
 // ── Companies ─────────────────────────────────────────────────
 export async function getAllCompanies() {
-  const { data, error } = await supabase
-    .from("companies")
-    .select("*, settings:company_settings(*)")
-    .order("created_at");
+  const { data, error } = await supabase.rpc("admin_list_companies");
   if (error) throw error;
   return data ?? [];
 }
 
 export async function createCompany(payload) {
   const { data, error } = await supabase
-    .from("companies").insert(payload).select().single();
+    .from("companies").insert(payload).select(COMPANY_FIELDS).single();
   if (error) throw error;
   // auto-create settings row
   await supabase.from("company_settings").insert({ company_id: data.id });
@@ -21,7 +19,7 @@ export async function createCompany(payload) {
 
 export async function updateCompany(id, updates) {
   const { data, error } = await supabase
-    .from("companies").update(updates).eq("id", id).select().single();
+    .from("companies").update(updates).eq("id", id).select(COMPANY_FIELDS).single();
   if (error) throw error;
   return data;
 }
@@ -83,27 +81,25 @@ export async function getAllUsers() {
 }
 
 export async function updateUserRole(id, role) {
-  const { data, error } = await supabase
-    .from("profiles").update({ role }).eq("id", id).select().single();
+  const { data, error } = await supabase.rpc("admin_update_profile", { p_user_id: id, p_updates: { role } });
   if (error) throw error;
   return data;
 }
 
 export async function assignUserToCompany(user_id, company_id, branch_id) {
-  const { data, error } = await supabase
-    .from("profiles")
-    .update({ company_id, branch_id })
-    .eq("id", user_id).select().single();
+  const { data, error } = await supabase.rpc("admin_update_profile", { p_user_id: user_id, p_updates: { company_id, branch_id } });
   if (error) throw error;
   return data;
 }
 
 // Reassign a VM / VM Controller to a different branch (e.g. they transferred stores) — company_id untouched.
 export async function assignUserBranch(user_id, branch_id) {
-  const { data, error } = await supabase
-    .from("profiles")
-    .update({ branch_id: branch_id || null })
-    .eq("id", user_id).select().single();
+  const { data, error } = await supabase.rpc("admin_update_profile", { p_user_id: user_id, p_updates: { branch_id: branch_id || null } });
   if (error) throw error;
   return data;
+}
+
+export async function adminDeleteProfile(user_id) {
+  const { error } = await supabase.rpc("admin_delete_profile", { p_user_id: user_id });
+  if (error) throw error;
 }

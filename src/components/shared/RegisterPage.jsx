@@ -3,7 +3,7 @@ import { supabase } from "../../lib/supabase.js";
 import { S, C } from "../../styles/theme.js";
 import { StyleTag } from "./Atoms.jsx";
 import { Logo } from "./Logo.jsx";
-import { completeProfileFromInvite, lookupCompanyByCode, lookupScopedInvite, lookupActiveBranches, lookupRegions, lookupBranchesByRegion } from "../../services/enterprise.service.js";
+import { completeProfileFromInvite, lookupScopedInvite, lookupEnrollmentBranches, lookupEnrollmentRegions } from "../../services/enterprise.service.js";
 import { t } from "../../lib/i18n.js";
 
 const PENDING_INVITE_KEY = "vismo_pending_invite";
@@ -33,48 +33,51 @@ export function RegisterPage({ onBack }) {
     setLoading(true); setErr("");
     try {
       const upperCode = code.trim().toUpperCase();
-      const companyMatch = await lookupCompanyByCode(upperCode) ?? await lookupScopedInvite(upperCode);
+      const companyMatch = await lookupScopedInvite(upperCode);
       if (companyMatch) {
         const normalizedCompany = {
           ...companyMatch,
-          id: companyMatch.id ?? companyMatch.company_id,
+          id: companyMatch.company_id ?? companyMatch.id,
           name: companyMatch.name ?? companyMatch.company_name,
           logo_url: companyMatch.logo_url ?? companyMatch.company_logo_url,
           accent_color: companyMatch.accent_color ?? companyMatch.company_accent_color,
         };
         setCompany(normalizedCompany); setRole(companyMatch.role);
         if (companyMatch.role === "area_manager") {
-          const regionList = await lookupRegions(normalizedCompany.id);
+          const regionList = await lookupEnrollmentRegions(upperCode);
           setRegions(regionList);
-          setSelectedRegions([]); setBranches([]); setPickedBranchIds([]);
+          setSelectedRegions([]); setBranches(await lookupEnrollmentBranches(upperCode)); setPickedBranchIds([]);
         } else if (companyMatch.role === "manager") {
           // Head VM is company-wide — no branch to pick
           setBranches([]);
         } else {
-          const branchData = await lookupActiveBranches(normalizedCompany.id);
+          const branchData = await lookupEnrollmentBranches(upperCode);
           setBranches(branchData);
-          if (branchData.length === 1) setBranchId(branchData[0].id);
+          setBranchId(branchData.length === 1 ? branchData[0].id : "");
         }
         setStep(2); return;
       }
       setErr(t("register.invalidCode", "Invalid invite code. Please check with your manager."));
-    } finally { setLoading(false); }
+    } catch (e) { setErr(e.message); }
+    finally { setLoading(false); }
   };
 
   const toggleRegion = async (r) => {
     const next = selectedRegions.includes(r) ? selectedRegions.filter(x => x !== r) : [...selectedRegions, r];
     setSelectedRegions(next);
     setPickedBranchIds([]);
-    if (!next.length) { setBranches([]); return; }
     setRegionLoading(true);
-    try { setBranches(await lookupBranchesByRegion(company.id, next.join(","))); }
+    try {
+      const allowed = await lookupEnrollmentBranches(code);
+      setBranches(next.length ? allowed.filter(b => next.some(r => r.trim().toLowerCase() === b.region?.trim().toLowerCase())) : allowed);
+    } catch (e) { setErr(e.message); }
     finally { setRegionLoading(false); }
   };
 
   const register = async () => {
     if (!name.trim() || !email.trim() || !password.trim()) { setErr("Please fill in all fields."); return; }
     if (password.length < 6) { setErr("Password must be at least 6 characters."); return; }
-    if (role === "area_manager" && (!selectedRegions.length || pickedBranchIds.length === 0)) { setErr("Pick your region(s) and at least one branch you manage."); return; }
+    if (role === "area_manager" && pickedBranchIds.length === 0) { setErr("Pick at least one branch allowed by your invite."); return; }
     if (role !== "area_manager" && branches.length > 0 && !branchId) { setErr("Please select your branch."); return; }
     setLoading(true); setErr("");
     try {
@@ -217,9 +220,9 @@ export function RegisterPage({ onBack }) {
                   <div style={{ fontSize:12, color:C.mutedColor, marginBottom:12 }}>No regions set up yet — ask your admin.</div>
                 )}
 
-                {selectedRegions.length > 0 && (
+                {branches.length > 0 && (
                   <div style={{ marginBottom:12 }}>
-                    <div style={S.lbl}>Which branch(es) in {selectedRegions.join(" + ")} do you manage?</div>
+                    <div style={S.lbl}>Which permitted branch(es) do you manage?</div>
                     {regionLoading ? (
                       <div style={{ fontSize:12, color:C.mutedColor }}>Loading branches...</div>
                     ) : (
